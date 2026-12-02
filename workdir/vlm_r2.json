@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The green diagonal ribbon reads \"...ST PICKED\" — most likely \"BEST PICKED\" or \"JUST PICKED\", but the start is cut off. No, it's not fully readable; the beginning of the text is obscured at the image edge.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795713621,
+  "id": "20261127012019daa2b2fda83e4162",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261127012019daa2b2fda83e4162",
+  "usage": {
+    "completion_tokens": 53,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 475,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 528
+  }
+}

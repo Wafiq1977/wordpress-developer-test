@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Top partial section (cropped cards with feature lists and green buttons):**\n\n- [?] [?] lead[?]\n- [?] [?] [?] site\n- [?] [?] [?]\n- [?] [?] [?]\n- [?] [?] keyword site\n- [?] [?] traffic [?]\n- [?] page optimized site\n- [?] monthly [?] traffic [?]\n- [?] inbound link + banking\n- [?] Product marketplace + survey + training\n- Green button: [?] [?] purchase (left card)\n- Green button: [?] [?] purchase (right card)\n\n**Portfolio / case studies section:**\n\nSection label: [?] [?] [?]\n\nHeading: Take your look[?] compatible [?]s, convert, and full [?] value [?] tool[?] [?]\n\nCarousel cards (left to right):\n\nCard 1:\n- Tag: [?] [?]\n- Title: DROPSHIPPING CAPITAL [?]\n- Stat: +548% [?]\n- Label: Siga[?] [?]n[?]\n\nCard 2:\n- Tag: [?]\n- Title: MONEY [?]ING [?]DE[?]\n- Stat: +298% [?]\n- Label: [?]\n\nCard 3:\n- Tag: [?]\n- Title: [?] [?]NG\n- Stat: +[?]88% [?]\n- Label: [?]\n\nCard 4:\n- Tag: [?]\n- Title: [?]\n- Stat: +178% [?]\n- Label: [?] [?]\n\nCard 5:\n- Tag: [?] [?]\n- Title: [?]\n- Stat: +148% [?]\n- Label: [?] [?]\n\nCarousel arrows: ‹ ›\n\n**Security & payments section:**\n\nSection label: // [?] & [?]T[?] [?]\n\nHeading: Your data and payment are handled properly\n- \"data\" and \"payment\" in green; rest in white\n\nSubheading: We don't [?] corner on [?] things [?] [?] — [?] want [?] your [?] [?] safe [?] leader[?] days[?]\n\nSix feature cards (icon, title, two-line description):\n\nCard 1:\n- Title: SSL [?]\n- Description: [?] [?] [?] [?] [?] [?]\n\nCard 2:\n- Title: PCI COMPLIANT [?]\n- Description: [?] [?] [?] [?] [?] [?]\n\nCard 3:\n- Title: SECURE PAYMENTS [?]\n- Description: [?] [?] [?] [?] [?] [?]\n\nCard 4:\n- Title: NDA [?]\n- Description: [?] [?] [?] [?] [?]\n\nCard 5:\n- Title: [?] [?]\n- Description: [?] [?] [?] [?] [?] [?]\n\nCard 6:\n- Title: 100% ON-TIME [?]\n- Description: [?] [?] [?] [?] [?] [?]\n\n*Note: This image is heavily compressed and low-resolution; most card titles, descriptions, and labels are unreadable and marked with [?]. Clearly legible text: \"Your data and payment are handled properly\", the stat percentages (+548%, +298%, +178%, +148%), and \"DROPSHIPPING CAPITAL\".*",
+        "reasoning_content": "The image is very low-res; much text is illegible. I'll transcribe what's readable with [?] markers.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708090,
+  "id": "202611262347566ada2b7e62714ba9",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202611262347566ada2b7e62714ba9",
+  "usage": {
+    "completion_tokens": 745,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    },
+    "prompt_tokens": 1317,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2062
+  }
+}

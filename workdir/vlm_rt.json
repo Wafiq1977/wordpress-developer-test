@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The ribbon text reads **\"MOST PICKED\"** in dark lettering along the green diagonal band in the top-right corner.\n\nIt appears **fully visible** — both the beginning (\"MOST\") and the end (\"PICKED\") are legible within the ribbon, with no letters cut off at the start or end.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795713657,
+  "id": "2026112701205580343feff9884e69",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "2026112701205580343feff9884e69",
+  "usage": {
+    "completion_tokens": 67,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1009,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1076
+  }
+}

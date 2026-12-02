@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Similarity: ~85%**\n\nRemaining meaningful differences, ordered by impact:\n\n1. **Hero background glow (biggest gap):** The reference has a strong, wide horizontal green glow/horizon band sweeping across the middle of the hero, plus a green gradient bleeding in from the left edge behind the headline. Your version is much darker/flatter — the glow is faint and confined, so the hero reads as near-black vs. the ref's saturated green atmosphere.\n\n2. **Vertical rhythm / section spacing:** The reference packs sections more tightly (services grid, process, why-choose-us, pricing flow with less dead space). Your implementation has noticeably more whitespace between sections, making the page longer and airier.\n\n3. **Hero headline scale & column split:** In the ref, the headline is tighter with the paragraph/checklist closer beneath it, and the hero text column vs. quote form are more evenly balanced. Your headline block is slightly larger with more gap before the checklist, pushing the CTA buttons lower.\n\n4. **Quote form card glow:** In the ref the form card has a bright green border glow that blends into the hero's background haze; yours has a cleaner, dimmer outline, so the card looks more isolated.\n\n5. **Process card connecting arrows:** The ref's arrows between process cards are brighter/more visible with a stronger left-to-right flow feel; yours are subtle and low-contrast.\n\n6. **\"Why choose us\" panel treatment:** The ref's single bordered container has a slightly lighter/greenish fill making it stand out as a distinct band; yours blends more into the page background.\n\n7. **Stats grid accent colors:** In the results section, ref stat cards have small green icon accents and slightly stronger green border glow; yours are flatter/darker.\n\n8. **Background texture:** The ref has a faint grid/noise texture visible in the hero and section transitions; yours is mostly uniform black.\n\nEverything else (nav, card layouts, pricing structure, security row, footer columns, color palette, typography) matches closely.",
+        "reasoning_content": "Compare visually. High similarity ~85%. Differences: hero background green glow weaker/different; hero missing quote form styling? Form present. Hero gradient/glow: ref has strong green horizontal glow band across hero; implementation less. Section \"Why choose us\" ref is a single contained panel with border; impl similar. Pricing cards: ref has chart images—impl has too. Portfolio images empty in impl (ignore per instructions? \"Ignore portfolio image contents\" — impl shows empty browser frames). Results stats layout: ref stats grid on right 2x2 — impl same. Differences:\n\n1. Hero background: ref has pronounced green glow band/horizon effect across hero; impl fainter.\n2. Section spacing/vertical rhythm — impl has larger gaps between sections.\n3. Hero heading color: ref \"SHIP\" blue; impl \"SHIP\" blue—ok. Ref heading layout narrower. Hero heading color of \"BUILD,\" green — same.\n4. Ref hero: green glow line under nav / behind quote form brighter.\n5. Stats cards in results: ref has icons top-right and colored; impl similar.\n6. Ref pricing buttons bright green; impl same.\n7. Ref footer darker with columns; impl same.\n8. Ref quote form width narrower; impl similar.\n9. Section \"Why choose us\": ref panel enclosed in single bordered container; impl too.\n10. Process cards: ref has arrows between cards and icons; impl has arrows too.\n11. Ref has red-ish? no.\n\nMain real differences: hero glow intensity/position, overall spacing tighter in ref, background texture/grid subtle, \"Most popular\" ribbon orientation, portfolio section arrows present in both. Score ~86.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708580,
+  "id": "2026112623555980d4012e60c74dc3",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "2026112623555980d4012e60c74dc3",
+  "usage": {
+    "completion_tokens": 763,
+    "completion_tokens_details": {
+      "reasoning_tokens": 342
+    },
+    "prompt_tokens": 8218,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 8981
+  }
+}

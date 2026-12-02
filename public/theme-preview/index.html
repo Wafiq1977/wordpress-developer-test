@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theme Preview — NexaLumina (static render of PHP output)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="main.css">
+<style>:root{--nx-green:#3ee66a;--nx-blue:#4da6ff;--nx-teal:#2dd4bf;--nx-bg:#050807;--nx-panel:#0b120e;--nx-heading-font:'JetBrains Mono';--nx-body-font:'Inter';}</style>
+</head>
+<body>
+<a class="nx-skip" href="#nx-main">Skip to content</a>
+
+<header class="nx-header" id="nx-header">
+	<nav class="nx-container nx-nav" aria-label="Main navigation">
+		<a class="nx-logo" href="#">
+			<span class="nx-logo-mark" data-icon="code" data-cls="nx-logo-ico"></span>
+			<span class="nx-logo-text"><span class="nx-logo-green">NEXA</span><span class="nx-logo-white">LUMINA</span></span>
+		</a>
+		<ul class="nx-menu">
+			<li class="current-menu-item"><a href="#home">HOME</a></li>
+			<li><a href="#services">SERVICES</a></li>
+			<li><a href="#portfolio">PORTFOLIO</a></li>
+			<li><a href="#pricing">PRICING</a></li>
+			<li><a href="#about">ABOUT US</a></li>
+			<li><a href="#blog">BLOG</a></li>
+			<li><a href="#contact">CONTACT</a></li>
+		</ul>
+		<div class="nx-nav-actions">
+			<a class="nx-wa-btn" href="#" aria-label="Chat on WhatsApp" data-icon="message"></a>
+			<a class="nx-btn nx-btn-primary nx-btn-sm" href="#quote">GET A QUOTE &rarr;</a>
+			<button class="nx-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+		</div>
+	</nav>
+	<div class="nx-mobile-menu" hidden><ul class="nx-mobile-links">
+		<li><a href="#home">HOME</a></li><li><a href="#services">SERVICES</a></li><li><a href="#portfolio">PORTFOLIO</a></li>
+		<li><a href="#pricing">PRICING</a></li><li><a href="#about">ABOUT US</a></li><li><a href="#blog">BLOG</a></li><li><a href="#contact">CONTACT</a></li>
+	</ul><div class="nx-mobile-cta"><a class="nx-btn nx-btn-primary" href="#quote">GET A QUOTE &rarr;</a></div></div>
+</header>
+
+<main id="nx-main" class="nx-main">
+
+<!-- ===================== HERO ===================== -->
+<section id="home" class="nx-hero">
+	<div class="nx-hero-bg" aria-hidden="true"></div>
+	<div class="nx-hero-burst" aria-hidden="true"></div>
+	<div class="nx-hero-grid-bg" aria-hidden="true"></div>
+	<div class="nx-hero-scanlines" aria-hidden="true"></div>
+	<div class="nx-hero-horizon" aria-hidden="true"></div>
+
+	<div class="nx-container nx-hero-grid">
+		<div class="nx-hero-copy">
+			<p class="nx-eyebrow">// WEB DEVELOPMENT AGENCY</p>
+			<h1 class="nx-hero-title">WE <span class="nx-hl-green">BUILD</span>, <span class="nx-hl-blue">SHIP</span> AND<br>GROW YOUR DIGITAL<br>BUSINESS</h1>
+			<p class="nx-hero-paragraph">From company profiles to custom platforms and mobile apps — we design, develop and launch digital products engineered to convert, with fixed pricing and zero surprises.</p>
+			<ul class="nx-hero-bullets">
+				<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Fixed quote, clear timeline — live in as fast as 7 days</li>
+				<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Direct daily communication via WhatsApp, no middlemen</li>
+				<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Post-launch support &amp; maintenance included in every build</li>
+			</ul>
+			<div class="nx-hero-ctas">
+				<a class="nx-btn nx-btn-primary" href="#pricing">BUY A PACKAGE NOW &rarr;</a>
+				<a class="nx-btn nx-btn-ghost" href="#contact">TALK TO US INSTEAD</a>
+			</div>
+		</div>
+
+		<div class="nx-hero-form-wrap" id="quote">
+			<div class="nx-quote-card">
+				<h2 class="nx-quote-title">Get Your Free Quote</h2>
+				<p class="nx-quote-sub">Tell us about your project and get a fixed quote within 24 hours.</p>
+				<p class="nx-quote-urgency">We onboard max. 5 new projects per month — slots fill fast.</p>
+				<form class="nx-quote-form" id="nx-quote-form">
+					<div class="nx-field"><label for="nx-name">NAME <span class="nx-req">*</span></label><input type="text" id="nx-name" name="name" required placeholder="Your full name"></div>
+					<div class="nx-field"><label for="nx-email">EMAIL <span class="nx-req">*</span></label><input type="email" id="nx-email" name="email" required placeholder="you@company.com"></div>
+					<div class="nx-field"><label for="nx-phone">PHONE / WHATSAPP</label><input type="tel" id="nx-phone" name="phone" placeholder="+62 8xx xxxx xxxx"></div>
+					<div class="nx-field"><label for="nx-interest">WHAT ARE YOU LOOKING FOR? <span class="nx-req">*</span></label>
+						<select id="nx-interest" name="interest" required>
+							<option value="" disabled selected>Select a service</option>
+							<option>Company Profile Website</option><option>E-Commerce Store</option><option>Custom Web App / Tools</option><option>Mobile App Development</option><option>Hosting &amp; Support</option><option>Something Else</option>
+						</select></div>
+					<div class="nx-field"><label for="nx-message">MESSAGE</label><textarea id="nx-message" name="message" rows="3" placeholder="Tell us a bit about your project..."></textarea></div>
+					<button type="button" class="nx-btn nx-btn-primary nx-btn-block">YES, I WANT MY FREE QUOTE &rarr;</button>
+					<p class="nx-form-status" role="status" aria-live="polite"></p>
+				</form>
+				<p class="nx-quote-disclaimer">No spam, no obligation. Your data stays private.</p>
+			</div>
+		</div>
+	</div>
+	<div class="nx-hero-beam" aria-hidden="true"></div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section id="services" class="nx-section">
+	<div class="nx-container">
+		<div class="nx-section-head">
+			<p class="nx-eyebrow nx-center">// WHAT WE DO</p>
+			<h2 class="nx-section-title nx-center">End-to-end <span class="nx-hl-green">builds</span>, not just design files</h2>
+			<p class="nx-section-sub nx-center">We handle strategy, design, development and launch — so you receive a finished product, not a pretty mockup.</p>
+		</div>
+		<div class="nx-cards-6">
+			<article class="nx-card"><span class="nx-card-icon" data-icon="code" data-cls="nx-ico-20"></span><h3 class="nx-card-title">Custom Web Development</h3><p class="nx-card-desc">Tailor-made websites and platforms built from scratch around your business goals.</p><span class="nx-card-arrow">&nearr;</span></article>
+			<article class="nx-card"><span class="nx-card-icon" data-icon="globe" data-cls="nx-ico-20"></span><h3 class="nx-card-title">Company Profile Sites</h3><p class="nx-card-desc">Professional websites that make your brand look credible and win client trust.</p><span class="nx-card-arrow">&nearr;</span></article>
+			<article class="nx-card"><span class="nx-card-icon" data-icon="cart" data-cls="nx-ico-20"></span><h3 class="nx-card-title">E-Commerce Sites</h3><p class="nx-card-desc">Online stores engineered to convert visitors into paying customers.</p><span class="nx-card-arrow">&nearr;</span></article>
+			<article class="nx-card"><span class="nx-card-icon" data-icon="smartphone" data-cls="nx-ico-20"></span><h3 class="nx-card-title">Mobile App Development</h3><p class="nx-card-desc">iOS &amp; Android apps your customers will love to use every day.</p><span class="nx-card-arrow">&nearr;</span></article>
+			<article class="nx-card"><span class="nx-card-icon" data-icon="dashboard" data-cls="nx-ico-20"></span><h3 class="nx-card-title">Web Apps &amp; Tools</h3><p class="nx-card-desc">Dashboards, portals and internal tools that automate your operations.</p><span class="nx-card-arrow">&nearr;</span></article>
+			<article class="nx-card"><span class="nx-card-icon" data-icon="server" data-cls="nx-ico-20"></span><h3 class="nx-card-title">Hosting &amp; Support</h3><p class="nx-card-desc">Fast, secure hosting with ongoing maintenance — we keep you online 24/7.</p><span class="nx-card-arrow">&nearr;</span></article>
+		</div>
+	</div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section id="about" class="nx-section nx-divider-top">
+	<div class="nx-container">
+		<div class="nx-section-head">
+			<p class="nx-eyebrow nx-center">// OUR PROCESS</p>
+			<h2 class="nx-section-title nx-center">From first message to <span class="nx-hl-green">live site</span><span class="nx-cursor" aria-hidden="true"></span></h2>
+		</div>
+		<ol class="nx-steps">
+			<li class="nx-step"><div class="nx-step-icons"><span class="nx-step-icon" data-icon="message" data-cls="nx-ico-16"></span><span class="nx-step-icon" data-icon="clock" data-cls="nx-ico-16"></span></div><h3 class="nx-step-title">Discovery</h3><p class="nx-card-desc">We listen to your goals, scope and budget in a free consultation call.</p><span class="nx-step-arrow"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
+			<li class="nx-step"><div class="nx-step-icons"><span class="nx-step-icon" data-icon="file" data-cls="nx-ico-16"></span><span class="nx-step-icon" data-icon="pen" data-cls="nx-ico-16"></span></div><h3 class="nx-step-title">Contract &amp; Deposit</h3><p class="nx-card-desc">Fixed quote, clear deliverables and timeline — signed and sealed.</p><span class="nx-step-arrow"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
+			<li class="nx-step"><div class="nx-step-icons"><span class="nx-step-icon" data-icon="palette" data-cls="nx-ico-16"></span></div><h3 class="nx-step-title">Design</h3><p class="nx-card-desc">We craft your UI on-brand, then review and refine it with you.</p><span class="nx-step-arrow"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
+			<li class="nx-step"><div class="nx-step-icons"><span class="nx-step-icon" data-icon="code" data-cls="nx-ico-16"></span></div><h3 class="nx-step-title">Build &amp; Review</h3><p class="nx-card-desc">We develop, test and polish until every pixel works perfectly.</p><span class="nx-step-arrow"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
+			<li class="nx-step"><div class="nx-step-icons"><span class="nx-step-icon" data-icon="rocket" data-cls="nx-ico-16"></span></div><h3 class="nx-step-title">Launch</h3><p class="nx-card-desc">Your site goes live. We monitor, support and help you grow.</p></li>
+		</ol>
+	</div>
+</section>
+
+<!-- ===================== WHY US ===================== -->
+<section class="nx-section">
+	<div class="nx-container">
+		<div class="nx-section-head">
+			<p class="nx-eyebrow nx-center">// WHY CHOOSE US</p>
+			<h2 class="nx-section-title nx-center">Built for businesses that need <span class="nx-hl-green">results</span>, not just a website</h2>
+		</div>
+		<div class="nx-features-panel">
+			<div class="nx-features-grid">
+				<div class="nx-feature"><span class="nx-hex" data-icon="lock" data-cls="nx-ico-20"></span><h3 class="nx-card-title">Free SSL Included</h3><p class="nx-card-desc">Every site ships with HTTPS and secure forms by default.</p></div>
+				<div class="nx-feature"><span class="nx-hex" data-icon="crown" data-cls="nx-ico-20"></span><h3 class="nx-card-title">10+ Years Combined Experience</h3><p class="nx-card-desc">Senior engineers only — your project is never a training ground.</p></div>
+				<div class="nx-feature"><span class="nx-hex" data-icon="rocket" data-cls="nx-ico-20"></span><h3 class="nx-card-title">Live in 3 Days</h3><p class="nx-card-desc">Landing pages shipped fast — without cutting corners.</p></div>
+				<div class="nx-feature"><span class="nx-hex" data-icon="headset" data-cls="nx-ico-20"></span><h3 class="nx-card-title">Ongoing Support Included</h3><p class="nx-card-desc">Help after launch: updates, fixes and improvements.</p></div>
+				<div class="nx-feature"><span class="nx-hex" data-icon="shield" data-cls="nx-ico-20"></span><h3 class="nx-card-title">Pay When You're Happy</h3><p class="nx-card-desc">Milestones approved by you before any invoice is paid.</p></div>
+				<div class="nx-feature"><span class="nx-hex" data-icon="gauge" data-cls="nx-ico-20"></span><h3 class="nx-card-title">Fully Managed</h3><p class="nx-card-desc">Hosting, backups and monitoring — all handled for you.</p></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- ===================== PRICING ===================== -->
+<section id="pricing" class="nx-section nx-divider-top">
+	<div class="nx-container">
+		<div class="nx-pricing-head">
+			<div>
+				<p class="nx-eyebrow">// PRICING</p>
+				<h2 class="nx-section-title">Pick a package, or tell us <span class="nx-hl-green">what you need</span></h2>
+				<p class="nx-section-sub">Transparent packages for every stage of your business.</p>
+				<ul class="nx-pricing-notes">
+					<li class="nx-note-green">&#10003; Most clients start here — best value for growing businesses</li>
+					<li class="nx-note-red">&#9888; Not sure? Book a free 20-min strategy call first</li>
+				</ul>
+			</div>
+			<a class="nx-contact-card" href="#">
+				<span class="nx-card-icon" data-icon="message" data-cls="nx-ico-20"></span>
+				<span><span class="nx-contact-note">Not sure which package fits?</span><strong class="nx-contact-label">Chat with us on WhatsApp — we'll recommend the right one.</strong></span>
+			</a>
+		</div>
+		<div class="nx-pricing-grid">
+			<article class="nx-plan">
+				<div class="nx-plan-top">
+					<figure class="nx-plan-img"><img src="images/pricing-starter.png" alt="Starter package illustration"></figure>
+					<div class="nx-plan-price-wrap">
+						<p class="nx-plan-name">Starter</p>
+						<p class="nx-plan-price">$899</p>
+						<p class="nx-plan-once">one-time payment</p>
+					</div>
+				</div>
+				<ul class="nx-plan-features">
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Custom website design</li>
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Up to 5 pages included</li>
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>On-page SEO setup</li>
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Mobile responsive</li>
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Contact form + hosting setup</li>
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>1 revision round included</li>
+				</ul>
+				<a class="nx-btn nx-btn-primary nx-btn-block" href="#quote">BUY THIS PACKAGE &rarr;</a>
+			</article>
+			<article class="nx-plan nx-plan-popular">
+				<span class="nx-popular-badge">MOST POPULAR</span>
+				<div class="nx-plan-top">
+					<figure class="nx-plan-img"><img src="images/pricing-business.png" alt="Business package illustration"></figure>
+					<div class="nx-plan-price-wrap">
+						<p class="nx-plan-name">Business</p>
+						<p class="nx-plan-price">$1,999</p>
+						<p class="nx-plan-once">one-time payment</p>
+					</div>
+				</div>
+				<ul class="nx-plan-features">
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Everything in Starter</li>
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Up to 12 pages or custom CMS</li>
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Blog / news section</li>
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Advanced SEO + schema markup</li>
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Analytics &amp; conversion tracking</li>
+					<li><span class="nx-check-circle" data-icon="check" data-cls="nx-ico-12"></span>Priority support — 30 days</li>
+				</ul>
+				<a class="nx-btn nx-btn-primary nx-btn-block" href="#quote">BUY THIS PACKAGE &rarr;</a>
+			</article>
+		</div>
+	</div>
+</section>
+
+<!-- ===================== PORTFOLIO ===================== -->
+<section id="portfolio" class="nx-section">
+	<div class="nx-container">
+		<div class="nx-section-head">
+			<p class="nx-eyebrow nx-center">// OUR WORK</p>
+			<h2 class="nx-section-title nx-center">Work we've shipped — and the <span class="nx-hl-green">real numbers</span> behind it</h2>
+		</div>
+		<div class="nx-carousel-wrap">
+			<button class="nx-carousel-btn nx-carousel-prev" type="button" aria-label="Previous projects">&lsaquo;</button>
+			<div class="nx-carousel" data-nx-carousel>
+				<article class="nx-project" data-nx-card>
+					<div class="nx-project-browser"><span></span><span></span><span></span></div>
+					<figure class="nx-project-img"><img src="images/portfolio-finance.png" alt="FinCapital project screenshot"></figure>
+					<div class="nx-project-body"><p class="nx-project-tag">B2B TECH</p><h3 class="nx-project-title">FinCapital</h3><p class="nx-project-stat">+548%</p><p class="nx-project-caption">Organic traffic in 6 months</p></div>
+				</article>
+				<article class="nx-project" data-nx-card>
+					<div class="nx-project-browser"><span></span><span></span><span></span></div>
+					<figure class="nx-project-img"><img src="images/portfolio-studio.png" alt="Honey Studio project screenshot"></figure>
+					<div class="nx-project-body"><p class="nx-project-tag">AGENCY</p><h3 class="nx-project-title">Honey Studio</h3><p class="nx-project-stat">+298%</p><p class="nx-project-caption">Qualified leads per month</p></div>
+				</article>
+				<article class="nx-project" data-nx-card>
+					<div class="nx-project-browser"><span></span><span></span><span></span></div>
+					<figure class="nx-project-img"><img src="images/portfolio-analytics.png" alt="Echo Analytics project screenshot"></figure>
+					<div class="nx-project-body"><p class="nx-project-tag">AI &amp; ML</p><h3 class="nx-project-title">Echo Analytics</h3><p class="nx-project-stat">+186%</p><p class="nx-project-caption">Conversion rate uplift</p></div>
+				</article>
+				<article class="nx-project" data-nx-card>
+					<div class="nx-project-browser"><span></span><span></span><span></span></div>
+					<figure class="nx-project-img"><img src="images/portfolio-learnedge.png" alt="LearnEdge project screenshot"></figure>
+					<div class="nx-project-body"><p class="nx-project-tag">ED-TECH</p><h3 class="nx-project-title">LearnEdge</h3><p class="nx-project-stat">+178%</p><p class="nx-project-caption">Course enrollments</p></div>
+				</article>
+				<article class="nx-project" data-nx-card>
+					<div class="nx-project-browser"><span></span><span></span><span></span></div>
+					<figure class="nx-project-img"><img src="images/portfolio-paystream.png" alt="PayStream project screenshot"></figure>
+					<div class="nx-project-body"><p class="nx-project-tag">FINTECH</p><h3 class="nx-project-title">PayStream</h3><p class="nx-project-stat">+248%</p><p class="nx-project-caption">Revenue growth YoY</p></div>
+				</article>
+			</div>
+			<button class="nx-carousel-btn nx-carousel-next" type="button" aria-label="Next projects">&rsaquo;</button>
+		</div>
+	</div>
+</section>
+
+<!-- ===================== SECURITY ===================== -->
+<section class="nx-section nx-divider-top">
+	<div class="nx-container">
+		<div class="nx-section-head">
+			<span class="nx-shield-badge" data-icon="shield" data-cls="nx-ico-32"></span>
+			<p class="nx-eyebrow nx-center">// SECURITY &amp; TRUST</p>
+			<h2 class="nx-section-title nx-center">Your <span class="nx-hl-green">data</span> and <span class="nx-hl-green">payment</span> are handled properly</h2>
+			<p class="nx-section-sub nx-center">We don't cut corners on the things you don't see — your project stays safe from day one.</p>
+		</div>
+		<div class="nx-tiles-panel">
+		<div class="nx-tiles">
+			<div class="nx-tile"><span class="nx-card-icon" data-icon="lock" data-cls="nx-ico-20"></span><h3 class="nx-tile-title">SSL Encrypted</h3><p class="nx-card-desc">Every site ships with HTTPS by default.</p></div>
+			<div class="nx-tile"><span class="nx-card-icon" data-icon="shield" data-cls="nx-ico-20"></span><h3 class="nx-tile-title">GDPR Compliant</h3><p class="nx-card-desc">Privacy-first practices on every build.</p></div>
+			<div class="nx-tile"><span class="nx-card-icon" data-icon="card" data-cls="nx-ico-20"></span><h3 class="nx-tile-title">Secure Payments</h3><p class="nx-card-desc">Protected transactions you can trust.</p></div>
+			<div class="nx-tile"><span class="nx-card-icon" data-icon="file" data-cls="nx-ico-20"></span><h3 class="nx-tile-title">NDA Available</h3><p class="nx-card-desc">Your idea stays yours — always.</p></div>
+			<div class="nx-tile"><span class="nx-card-icon" data-icon="cloud" data-cls="nx-ico-20"></span><h3 class="nx-tile-title">Daily Backups</h3><p class="nx-card-desc">Automatic backups, never lose data.</p></div>
+			<div class="nx-tile"><span class="nx-card-icon" data-icon="chart" data-cls="nx-ico-20"></span><h3 class="nx-tile-title">99.9% Uptime</h3><p class="nx-card-desc">Monitored around the clock, 24/7.</p></div>
+		</div>
+		</div>
+	</div>
+</section>
+
+<!-- ===================== RESULTS ===================== -->
+<section id="blog" class="nx-section">
+	<div class="nx-container">
+		<div class="nx-results-panel">
+			<div class="nx-results-copy">
+				<p class="nx-eyebrow">// OUR RESULTS</p>
+				<h2 class="nx-section-title nx-left">Sites we've built consistently <span class="nx-hl-green">rank</span>, <span class="nx-hl-blue">convert</span>, and hold up under <span class="nx-hl-green">real traffic</span></h2>
+				<p class="nx-section-sub">840+ pages delivered, 100% on-time launches — our numbers are verified by real clients, <strong class="nx-hl-green">not just marketing claims.</strong></p>
+				<div class="nx-pills">
+					<span class="nx-pill" data-icon="zap" data-cls="nx-ico-14">Performance-First Builds</span>
+					<span class="nx-pill" data-icon="smartphone" data-cls="nx-ico-14">Tested on Real Devices</span>
+					<span class="nx-pill" data-icon="check" data-cls="nx-ico-14">Built to Be Maintained</span>
+				</div>
+			</div>
+			<div class="nx-stats-grid">
+				<div class="nx-stat nx-stat-green"><span class="nx-stat-icon" data-icon="crown" data-cls="nx-ico-20"></span><p class="nx-stat-value">#1</p><p class="nx-stat-caption">Google rankings delivered</p></div>
+				<div class="nx-stat nx-stat-teal"><span class="nx-stat-icon" data-icon="globe" data-cls="nx-ico-20"></span><p class="nx-stat-value">41</p><p class="nx-stat-caption">Countries served</p></div>
+				<div class="nx-stat nx-stat-green"><span class="nx-stat-icon" data-icon="trending" data-cls="nx-ico-20"></span><p class="nx-stat-value">+156%</p><p class="nx-stat-caption">Avg. traffic growth</p></div>
+				<div class="nx-stat nx-stat-teal"><span class="nx-stat-icon" data-icon="award" data-cls="nx-ico-20"></span><p class="nx-stat-value">12</p><p class="nx-stat-caption">Industry awards won</p></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="nx-footer" id="contact">
+	<div class="nx-container nx-footer-grid">
+		<div class="nx-footer-brand">
+			<a class="nx-logo" href="#">
+				<span class="nx-logo-mark" data-icon="code" data-cls="nx-logo-ico"></span>
+				<span class="nx-logo-text"><span class="nx-logo-green">NEXA</span><span class="nx-logo-white">LUMINA</span></span>
+			</a>
+			<p class="nx-footer-tagline">We design, we build, we grow. We help businesses dominate the digital world with websites that actually perform.</p>
+			<div class="nx-socials">
+				<a href="#" aria-label="Facebook" data-icon="facebook"></a>
+				<a href="#" aria-label="Instagram" data-icon="instagram"></a>
+				<a href="#" aria-label="Dribbble" data-icon="dribbble"></a>
+				<a href="#" aria-label="LinkedIn" data-icon="linkedin"></a>
+				<a href="#" aria-label="YouTube" data-icon="youtube"></a>
+				<a href="#" aria-label="WhatsApp" data-icon="message"></a>
+			</div>
+		</div>
+		<nav class="nx-footer-col" aria-label="Quick links">
+			<h3>QUICK LINKS</h3>
+			<ul class="nx-footer-links">
+				<li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li>
+				<li><a href="#pricing">Pricing</a></li><li><a href="#about">About Us</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li>
+			</ul>
+		</nav>
+		<nav class="nx-footer-col" aria-label="Our services">
+			<h3>OUR SERVICES</h3>
+			<ul class="nx-footer-links">
+				<li><a href="#services">Web Development</a></li><li><a href="#services">E-Commerce Solutions</a></li><li><a href="#services">Mobile App Development</a></li>
+				<li><a href="#services">Web Apps &amp; Tools</a></li><li><a href="#services">UI/UX Design</a></li><li><a href="#services">SEO Optimization</a></li><li><a href="#services">Hosting &amp; Support</a></li>
+			</ul>
+		</nav>
+		<div class="nx-footer-col">
+			<h3>CONTACT US</h3>
+			<ul class="nx-footer-contact">
+				<li><span class="nx-fc-ico" data-icon="mail" data-cls="nx-ico-14"></span><span><small>Email</small>hello@nexalumina.com</span></li>
+				<li><span class="nx-fc-ico" data-icon="phone" data-cls="nx-ico-14"></span><span><small>Phone / WhatsApp</small>+62 812-3456-7890</span></li>
+				<li><span class="nx-fc-ico" data-icon="pin" data-cls="nx-ico-14"></span><span><small>Office</small>Jakarta, Indonesia</span></li>
+				<li><span class="nx-fc-ico" data-icon="clock" data-cls="nx-ico-14"></span><span><small>Hours</small>Mon – Sat: 09:00 – 18:00 WIB</span></li>
+			</ul>
+		</div>
+	</div>
+	<div class="nx-footer-bottom">
+		<div class="nx-container nx-footer-bottom-inner">
+			<p>© 2025 NexaLumina. All rights reserved.</p>
+			<p class="nx-footer-built">Built with <span class="nx-hl-green">&lt;/&gt;</span> NexaLumina</p>
+		</div>
+	</div>
+</footer>
+
+<script src="icons.js"></script>
+<script>
+// Header scroll + carousel arrows (mirrors main.js)
+var header = document.getElementById('nx-header');
+window.addEventListener('scroll', function(){ header.classList.toggle('is-scrolled', window.scrollY > 16); }, {passive:true});
+document.querySelectorAll('[data-nx-carousel]').forEach(function(track){
+	var wrap = track.closest('.nx-carousel-wrap'); if (!wrap) return;
+	var card = track.querySelector('[data-nx-card]');
+	var step = card ? card.offsetWidth + 12 : 320;
+	wrap.querySelector('.nx-carousel-prev').addEventListener('click', function(){ track.scrollBy({left:-step, behavior:'smooth'}); });
+	wrap.querySelector('.nx-carousel-next').addEventListener('click', function(){ track.scrollBy({left:step, behavior:'smooth'}); });
+});
+var burger = document.querySelector('.nx-burger'); var mm = document.querySelector('.nx-mobile-menu');
+if (burger && mm) burger.addEventListener('click', function(){ mm.hidden = !mm.hidden; });
+</script>
+</body>
+</html>

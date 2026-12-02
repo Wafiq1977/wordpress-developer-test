@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Yes. \"TECH AGENCY\" (headline), plus \"Secure,\" \"Market,\" \"Learn More,\" and nav items like \"Home\" and \"About Us\" are readable, even though parts of the image are blurred.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795714213,
+  "id": "20261127013011dcaee8f187c24872",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261127013011dcaee8f187c24872",
+  "usage": {
+    "completion_tokens": 48,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1385,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1433
+  }
+}

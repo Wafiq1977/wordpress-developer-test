@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "In this image, there is **no ribbon visible at all** — and therefore no readable \"MOST PICKED\" text.\n\nWhat the image actually shows:\n\n- **Top portion:** Three pricing-tier description columns on a dark background with a faint dot grid:\n  - \"Growth Support (Monthly)\" — \"Iterate with real data after launch, month after month.\" (partially cut off at the very top)\n  - \"Owner-Friendly\" — \"Everything documented and handed over — you stay in control.\"\n  - \"Fully Managed\" — \"Hosting, backups, updates and monitoring — all on us.\"\n- **Middle:** A horizontal dark section separated by a thin dark-green rule.\n- **Bottom edge:** A partial large green heading showing only \"hat you\" (likely \"...what you get\" or similar), clipped at the bottom-left.\n\nThe top-right corner of the image contains only the \"Fully Managed\" text block on the dotted dark background — **no green diagonal ribbon, no badge, and no \"MOST PICKED\" label appears anywhere in this crop**. If a ribbon exists on the full page, it is outside the bounds of this zoomed view.",
+        "reasoning_content": "No ribbon visible in this crop.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795713162,
+  "id": "202611270112361d1600bb20fb4068",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202611270112361d1600bb20fb4068",
+  "usage": {
+    "completion_tokens": 247,
+    "completion_tokens_details": {
+      "reasoning_tokens": 7
+    },
+    "prompt_tokens": 888,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1135
+  }
+}

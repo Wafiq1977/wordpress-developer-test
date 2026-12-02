@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Here's my quality report for each section:\n\n## 1) HERO — ❌ Problem found\nThe form submit button **\"YES I WANT MY FREE QUOTE\" is NOT properly styled**:\n- It renders as a **light gray/white default button** instead of the site's green accent style (like the \"GET A PACKAGE NOW\" / \"GET A QUOTE\" buttons).\n- **Text is dark on light gray** — off-brand and low contrast with the dark theme.\n- The **arrow icon (→) is misplaced**: it sits at the far left edge of the button, while the label is centered. They should be grouped together as one centered unit (text + arrow side by side).\n- Likely cause: unstyled `<button>`/`<input type=\"submit\">` missing CSS classes.\n\n## 2) PRICING — ❌ Problems found\n- **3D illustration images have visible hard black rectangles**: the \"Starter\" layered-squares image and \"Business\" bar-chart image both sit in opaque **black boxes that clash against the slightly lighter dark-green card background** (`#0d130d`-ish vs pure black). They need transparent PNG/WebP or a matching background.\n- **Layout imbalance**: only **2 pricing cards** (Starter / Business) are shown, both left-weighted with a large empty dark area to the right. If a third tier exists it's missing; otherwise the two cards should be centered or wider.\n- Inside cards, the illustration occupies the left column, but feature lists wrap awkwardly (e.g. \"Blog on CMS (up to 10 pages)\" and \"Faster dev + QA\" wrap), making rows uneven between the two columns.\n\n## 3) CASE STUDIES — ✅ Mostly OK, minor issue\n- All 5 card thumbnails **are visible and loading correctly** (dashboard mock, house landing page, B2B analytics chart, appointment scheduler, tech site). No blank images.\n- Minor: thumbnails appear slightly different in tone (one bright green chart vs darker mockups) — acceptable, but carousel arrows (‹ ›) float over the first/last cards, partially overlapping thumbnails.\n\n## 4) FOOTER — ✅ OK\n- **4 columns present**: logo + tagline (NEXORA), Quick Links (7 items), Our Services (8 items), Contact Us (email, phone, WhatsApp, hours).\n- **5 social icons render fine** (Facebook, Instagram, LinkedIn, YouTube, Telegram) in circular outlined buttons.\n- Copyright bar and \"Built with WordPress\" credit both intact.\n\n## Priority fixes\n1. **Style the hero submit button** — green background, centered \"YES I WANT MY FREE QUOTE\" with arrow icon inline after text.\n2. **Fix pricing illustrations** — remove black square backgrounds (use transparent images).\n3. **Rebalance pricing grid** — add third card or center/expand the two cards.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795712626,
+  "id": "20261127010332697d7bd4d2b8422d",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261127010332697d7bd4d2b8422d",
+  "usage": {
+    "completion_tokens": 606,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 7321,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 7927
+  }
+}

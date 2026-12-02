@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**1) Layout responsiveness: ✅ Yes.** Content fits within the 390px width with no horizontal overflow; elements (buttons, cards, form) stack vertically with full-width buttons.\n\n**2) Mobile menu: ✅ Open and working.** The menu panel is expanded (X/close icon visible) and shows links (HOME active in green, SERVICES, PORTFOLIO, PRICING, ABOUT US, BLOG, CONTACT) plus a \"GET A QUOTE →\" CTA.\n\n**Minor note:** The menu overlays page content — this is expected behavior for an open drawer/overlay menu, but it slightly clips the \"Post-launch support\" checklist item underneath.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708866,
+  "id": "20261127000101f81bea53e0174d68",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261127000101f81bea53e0174d68",
+  "usage": {
+    "completion_tokens": 142,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 498,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 640
+  }
+}

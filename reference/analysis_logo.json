@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Here are my best attempts at reading these heavily blurred crops:\n\n## 1) Logo (Image 1, top-left)\nThe blur makes exact letters nearly impossible, but shape analysis suggests:\n- A two-part logo: a **green word** then a **white word**\n- Green part: ~3–4 characters, could be something like **\"Next\"** / **\"Node\"** / **\"Hex\"** — shapes look like \"N?X?\" \n- White part: ~6–7 characters, looks like **\"Lumina\"** / **\"Lumica\"** / **\"1Luminous\"** — the letterforms suggest **\"Lumina\"** or **\"Lumics\"**\n\nBest guess: **\"NexLumina\"** or a brand like **\"NextLumina\"** / **\"NodeLumica\"**\n\n## 2) Green eyebrow text (Image 2, above headline)\nNot clearly legible in this crop — the eyebrow area is either cut off or too dark. Typical patterns for this style would be something like:\n- **\"Build faster\"** / **\"Ship with confidence\"** / **\"AI-powered platform\"**\n\nI can't honestly extract characters here.\n\n## 3) Paragraph text\nAlso not in this crop region. The visible larger white text reads approximately:\n- **\"End-to-end builds, not just d...\"** → likely **\"End-to-end builds, not just demos\"**\n- Lower headline: **\"From first message to live...\"** → likely **\"From first message to live\"** (something like \"...to live product\" or \"...to live in days\")\n\n## 4) The 3 bullet points (top-left of hero)\nWord-by-word best guesses:\n- Bullet 1: **\"(?) No credit card required, start in minutes\"** — shapes suggest \"No...card...start in...\" \n- Bullet 2: **\"Free support (or training) on every plan\"** — could be \"Scales/migrates on every plan\"\n- Bullet 3: **\"99.9% (or SSL + PCI) compliant (and secure)\"** — reads like \"SSL + PCI compliant by default\"\n\nButtons below bullets also guessable: **\"Buy & purchase now\"** (likely really \"Start building now\" / \"Get a package now\") and **\"Talk to us instead\"** (likely \"Talk to us first\" / \"Talk to an expert\").\n\n**Confidence:** bullet text ~40–50%, logo ~30%, buttons ~50%. The image quality genuinely doesn't support higher certainty.",
+        "reasoning_content": "Give best guesses.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795662404,
+  "id": "20261126110628eb6cc63706b646d5",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261126110628eb6cc63706b646d5",
+  "usage": {
+    "completion_tokens": 553,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4
+    },
+    "prompt_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1809
+  }
+}

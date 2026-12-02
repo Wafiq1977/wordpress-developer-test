@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# Transcription of Terminal-Style Website (Top Section)\n\n## Top Navigation Bar (white text, small caps)\n- **HOME** (highlighted/green-ish active state)\n- SERVICES\n- PORTFOLIO\n- PRICING\n- ABOUT US\n- BLOG\n- CONTACT\n- **GET A QUOTE** (GREEN button, with a dropdown arrow ▾)\n- A small square/cart-style icon button on the far right (outlined, dark)\n\n---\n\n## Left Hero Section\n\n### Headline (large, uppercase):\n- **WE** — WHITE\n- **BUILD,** — GREEN\n- **SHIP** — BLUE\n- **AND** — WHITE\n- **GROW YOUR DIGITAL** — WHITE\n- **BUSINESS** — WHITE\n\n### Small label above headline (dim green/gray, hard to read):\nSomething like: `// BUILD → SHIP → SCALE` (very small, low-legibility; appears as a terminal-style tagline)\n\n### Paragraph (small, gray/white text, partially legible):\n> \"...advisors, platforms, custom platforms and mobile apps — engineered with a security-first rule on AI-assisted agile pipelines, optimized around the strict, no-brainer approach.\"\n\n*(Exact wording is blurry; structure reads: \"[web] advisors, platforms, custom platforms and mobile apps — engineered with a security-first rule on AI-assisted agile pipelines, optimized around the [results, no-brainer] approach.)*\n\n### Checklist (3 items, each with a small green checkmark icon ✓, white text):\n- ✓ **AI-enhanced agile execution, ready to [Pilot]**\n- ✓ **Security [engineered] on [green/highlighted word]**\n- ✓ **[No] + [fixed] [something] — no [delays]**\n\n*(Text is quite blurry; each bullet has one greenish highlighted word.)*\n\n### Buttons:\n- **BUY A PACKAGE NOW** — GREEN filled button, dark text\n- **TALK TO US TODAY** — outlined/white-border button, white text\n\n---\n\n## Right Side — Quote Form Panel (dark card with green top border, terminal-style)\n\n### Header:\n- **Get Your Free Quote** — WHITE bold title\n\n### Small colored text under title (blurry, appears as two-tone error/hint text):\n- Line in RED/dim: \"No credit card ... required ...\" \n- Line in GREEN/dim: \"...secure & confidential...\" \n*(Likely: \"No obligation, cancel anytime\" / \"Reply within 24 hours\" style microcopy — illegible precisely.)*\n\n### Form fields (each with a label in GREEN above a dark input box with green border):\n\n1. Label (green): **NAME** — input field (dark, empty)\n2. Label (green): **EMAIL** — input field (dark, empty)\n3. Label (green): **PHONE / WHATSAPP** — input field (dark, empty)\n4. Label (green): **WHAT ARE YOU LOOKING FOR?** — input/textarea field (dark, empty)\n5. Label (green): **BUDGET** (appears as ~\"B-C-E\" / \"[$...$]\" — likely a dropdown/select for budget range) — field with placeholder text inside\n6. Below: a line of tiny gray text (e.g., \"We'll reply within one business day\" — mostly illegible)\n\n### Submit button:\n- **Yes, I Want My Free Quote »** — GREEN filled button, dark text (with arrow/»)\n\n### Footer microcopy under button (small gray, two short lines, blurry):\n- Something like: \"By submitting you agree to our privacy policy\" / \"No spam, ever.\" *(illegible precisely)*\n\n---\n\n## Bottom Section Header\n\n- **End-to-end Builds, not just design files** — \"End-to-end\" and \"not just design files\" in WHITE; **Builds** in GREEN\n- Subline (small gray): \"...strategy, design, engineering, and growth — a true end-to-end build partner...\" *(blurry)*\n\n## Bottom Card Row (partially visible, small icons + labels):\n- Website Build\n- E-commerce\n- Mobile App\n- AI & Global\n- Hosting & *(cut off)*\n\nEach item sits in a small outlined card with a green terminal-style icon (e.g., `>_` prompt icon) on the left.\n\n---\n\n**Note:** The image resolution is low, so paragraph body text, checklist details, and microcopy are partially estimated; all headings, buttons, nav items, and form labels are transcribed as accurately as the pixels allow.",
+        "reasoning_content": "Transcribe best effort, noting blur.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795710098,
+  "id": "202611270021171845160f37d74ea9",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202611270021171845160f37d74ea9",
+  "usage": {
+    "completion_tokens": 971,
+    "completion_tokens_details": {
+      "reasoning_tokens": 8
+    },
+    "prompt_tokens": 490,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1461
+  }
+}

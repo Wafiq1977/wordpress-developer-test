@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Yes, the image contains readable text:\n\n- **Navigation menu:** \"Home,\" \"About Us,\" \"Services,\" \"Contact\"\n- **Headline (glowing green):** \"TECH AGENCY AGENCY\" (notably, \"AGENCY\" appears twice)\n- **Button:** \"Learn More\"\n- **Feature labels:** \"Secure\" and \"Market\"\n- Below \"Secure\" and \"Market\" there are lines of small text that are illegible/garbled (unreadable placeholder-like text)",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795714200,
+  "id": "202611270129573d369fcd58224d6b",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202611270129573d369fcd58224d6b",
+  "usage": {
+    "completion_tokens": 106,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1390,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1496
+  }
+}

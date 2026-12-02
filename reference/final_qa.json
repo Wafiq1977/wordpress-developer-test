@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**QA Check — NexaLumina:**\n\n1. **Sections:** All render correctly — hero + form, services grid (6), process (5 steps), benefits (6), pricing (2 packages), portfolio carousel, security (6 cards), results stats, and footer all display fully. ✅\n2. **Pricing images:** Both isometric illustration images ($899 / $1,899) render clearly with green-bordered frames. ✅\n3. **Professional appearance:** Consistent dark/green theme, cohesive typography, good spacing and hierarchy. ✅\n\n**Remaining minor (non-critical) issues:**\n- Pricing headline \"Pick a package, or tell us what you need\" wraps awkwardly at top-left; slight left-margin inconsistency vs other sections.\n- Portfolio card 3 text (\"ds, board...\") appears slightly clipped at top.\n- No critical blockers — ship-ready.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795663843,
+  "id": "20261126113032ebe0b310c45d4659",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261126113032ebe0b310c45d4659",
+  "usage": {
+    "completion_tokens": 188,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 8044,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 8232
+  }
+}

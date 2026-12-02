@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Review @390px:**\n\n1) **Responsive stacking — OK ✅.** All grids (services, process, why-us, security, stats, footer) collapse to single/two-column layout properly. Pricing cards stack vertically.\n\n2) **Horizontal overflow — None visible ✅.** Headings like \"WE BUILD, SHIP AND GROW YOUR DIGITAL BUSINESS\" wrap correctly. Work section carousel appears partially cut (\"Honey S...\", \"+298%\") — this looks like an intentional horizontal scroll, but if it's not scrollable/swipeable it would count as overflow. Worth verifying it swipes on touch.\n\n3) **Readability — Mostly good ✅.** Body text (~14–16px) is fine. Two cautions:\n   - The process cards' body copy looks quite small/tight at 390px — check ≥13px.\n   - Green (#4ADE80-ish) on dark passes contrast, but the faint gray placeholder text (\"Tell us a bit about your project…\") is on the edge of low contrast.\n   - Strikethrough red text (\"We onboard max. 5 new projects...\") is readable but small.\n\n**Verdict: No blocking issues.** One actionable: confirm the \"Our Work\" cards horizontally scroll (add `overflow-x: auto` + snap points if not already), otherwise they'll clip.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795709763,
+  "id": "2026112700155771ba2a14d9714131",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "2026112700155771ba2a14d9714131",
+  "usage": {
+    "completion_tokens": 286,
+    "completion_tokens_details": {
+      "reasoning_tokens": 285
+    },
+    "prompt_tokens": 3540,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 3826
+  }
+}

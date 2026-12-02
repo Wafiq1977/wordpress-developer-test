@@ -1,0 +1,60 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"layout": {
+			"contentSize": "1200px",
+			"wideSize": "1320px"
+		},
+		"color": {
+			"custom": false,
+			"defaultPalette": false,
+			"palette": [
+				{
+					"slug": "nx-bg",
+					"name": "Page Background",
+					"color": "#070d08"
+				},
+				{
+					"slug": "nx-surface",
+					"name": "Card Surface",
+					"color": "#0d160e"
+				},
+				{
+					"slug": "nx-accent",
+					"name": "Accent Green",
+					"color": "#4ade80"
+				},
+				{
+					"slug": "nx-text",
+					"name": "Text",
+					"color": "#e8f2ea"
+				},
+				{
+					"slug": "nx-muted",
+					"name": "Muted Text",
+					"color": "#8fa392"
+				}
+			]
+		},
+		"typography": {
+			"fluid": false,
+			"fontFamilies": [
+				{
+					"slug": "nx-mono",
+					"name": "Terminal Mono",
+					"fontFamily": "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+				}
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--nx-bg, #070d08)",
+			"text": "var(--nx-text, #e8f2ea)"
+		},
+		"typography": {
+			"fontFamily": "var(--nx-font-family, 'JetBrains Mono', monospace)"
+		}
+	}
+}

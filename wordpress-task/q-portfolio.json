@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**1) Card count:** 5 cards total — 4 fully visible + 1 partial card on the right edge (plus a tiny sliver of a partial card on the far left).\n\n**2) Card contents, top-to-bottom:**\n- Website screenshot image (mockup preview)\n- Small green category/tag text (e.g., \"FINTECH / DASHBOARD\")\n- Card title (case study name, e.g., \"MERCHANT PORTAL,\" \"MONEY TRANSFER CYCLE,\" \"EXCHANGE PLATFORM,\" \"PAYMENTS GATEWAY\")\n- Green growth stat (e.g., +148%, +200%, +100%, +120%, +150%)\n- Small gray caption/description line at the bottom\n\n**3) Arrows:** Circular prev/next arrow buttons vertically centered on the far left and far right edges of the carousel row.\n\n**4) Stats placement:** Displayed in the dark info bar *below* the image — not overlaid on the image.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708335,
+  "id": "20261126235209272a0a09fcbd4dd6",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261126235209272a0a09fcbd4dd6",
+  "usage": {
+    "completion_tokens": 204,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 2101,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2305
+  }
+}

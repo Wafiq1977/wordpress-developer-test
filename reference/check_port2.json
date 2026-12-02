@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "YES. The cards now show actual images:\n\n1. **FinCapital** — a photo of a man in a suit in front of a dark stock chart/graph background.\n2. **Honey Studio** — a photo of two people (a woman and a man) working together at a desk with a laptop, papers, and colorful sticky notes.\n3. **Echo Analytics** — a dark analytics dashboard screenshot with green charts, graphs, and pie charts.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795663147,
+  "id": "202611261119043200bea5cd2649b2",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202611261119043200bea5cd2649b2",
+  "usage": {
+    "completion_tokens": 94,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1576,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1670
+  }
+}

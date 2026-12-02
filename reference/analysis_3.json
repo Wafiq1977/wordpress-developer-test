@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# Section 3 (Third Quarter) — Detailed Breakdown\n\n## 1) Top Edge (tail of previous section)\n- Six small feature/card columns with headings + 2–3 lines of body text each (partially cut off at top). Headings appear to be short 2–4 word labels; text is illegible due to blur, but each card sits on a dark rounded panel spanning full width.\n\n## 2) Pricing Section\n**Small green eyebrow label** above heading (short tag, e.g., \"Pricing\").\n\n**Heading (monospace font):** \"Pick a package, or tell us what you need\" — \"Pick a package, or tell us\" in white, \"what you need\" in green.\n\n**Subtext:** 2 lines of small gray body copy beneath the heading.\n\n**Two small bullet lines under subtext:**\n- Green bullet: something like \"One time payment, no hidden fees\" (green mono text)\n- Red/pink bullet: a warning-like line, e.g., \"Not a monthly fee — one time\" \n\n**Callout card (top right, green-bordered glowing box):**\n- Small chat/speech-bubble icon in rounded green-bordered square\n- Two lines: first line small gray text (\"Not sure which package fits?\"), second line green/white mono text — appears to be **\"Call / WhatsApp us\"** style contact CTA (blur makes exact number illegible; ends in \"-0\").\n\n### Pricing Cards (2 cards, side by side)\n\n**Card 1 — Starter:**\n- Left: isometric green wireframe graphic (layered platform/stack illustration)\n- Price: **$899** (large, bright green) + small green label after it (package name, ~\"Starter\")\n- 6 features in 2 columns with green checkmarks:\n  - \"Custom website/design\"\n  - \"12 pages included\" \n  - \"SEO-friendly setup\"\n  - \"Mobile responsive\"\n  - \"2D/3D motion work\"\n  - \"Ready in ~2 weeks\" (approx.)\n- Full-width bright green button: **\"Buy this package\"** (with small cart/tag icon)\n\n**Card 2 — Business (has \"MOST POPULAR\"-style corner ribbon, diagonal green badge top-right):**\n- Left: green 3D isometric bar chart with rising arrow line graphic\n- Price: **$1,899** (large, bright green) + green package label (\"Business\")\n- 6 features in 2 columns with green checkmarks:\n  - \"Fully custom design\"\n  - \"10/15+ pages included\"\n  - \"3 pages / conversion copy\"\n  - \"5 rounds / extra revisions\"\n  - \"Analytics + insights\"\n  - \"SEO, ads setup & ongoing\" (longest line wraps)\n- Full-width bright green button: **\"Buy this package\"**\n\n## 3) Portfolio / Case Studies Section\n- Small green centered eyebrow: \"OUR WORK\" style label (~\"Recent Projects\")\n- Centered white heading: **\"Here's work built completely with, honest, and felt as some real numbers\"** (blur — likely \"Work we've built completely — see, convert, and feel the real results\")\n- Horizontal carousel of **5 project cards** (dark cards, image on top, text below), with circular prev (‹) and next (›) arrow buttons on far left/right edges:\n\n1. **Card 1** — dark hero screenshot, professional man in suit; label \"BRAND / FINANCE\"-style tag; title ~\"Financing capital\"; big green stat: **+548%**; caption below (\"Signups / traffic\")\n2. **Card 2** — image of man + woman (team photo, light background); title ~\"Honey Studio Cloud\" / \"Money Guide Click\"; green stat: **+298%**; caption \"Revenue growth\"\n3. **Card 3** — dark screenshot with text overlay; title ~\"Echo Analytics\"; green stat: **+105%** (or +1A0%); caption below\n4. **Card 4** — light screenshot with man in blue shirt at desk; title ~\"MediCore Clinic\"; green stat: **+176%**; caption \"Appointment bookings\"\n5. **Card 5** — dark dashboard screenshot; title ~\"Enterprise Cloud\"; green stat: **+118%** (or +146%); caption below\n\nEach card: small green category tag above title, white title, large green percentage, gray caption line.\n\n## 4) Trust / Security Section (bottom of quarter)\n- Small green centered eyebrow: \"SECURITY & TRUST\"-style label\n- Large green shield icon with white checkmark (left of/above heading)\n- Centered heading (mono): **\"Your data and payment are handled properly\"** — \"data\" and \"payment\" highlighted in green\n- One line gray subtext beneath\n\n**Row of 6 icon tiles** (evenly spaced, dark rounded squares, green glowing icons, label + tiny caption each — captions largely illegible):\n1. Lock icon — \"SSL/Encrypted\" style label\n2. Shield icon — \"GDPR Compliant\"\n3. Card/payment icon with shield — \"Secure Payment\" / \"Charge protected\"\n4. Document icon with green badge — \"NDA Available\"\n5. Cloud/server icon — \"Daily Backups\"\n6. Bar-chart icon — \"99.9% Uptime\" style stat\n\n## Layout Notes\n- Full dark (near-black) background with neon-green (#00E676-ish) accents throughout\n- Monospace/pixel-style font for headings and prices\n- Section 3 flow: pricing header row (heading left, contact card right) → two pricing cards grid → carousel portfolio strip → security/trust banner → icon grid row\n- Green glow/border effects on CTA card and ribbon; carousel arrows are circular outlined buttons at viewport edges",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795662307,
+  "id": "202611261104281e44c0f3fb454f50",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202611261104281e44c0f3fb454f50",
+  "usage": {
+    "completion_tokens": 1248,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1912,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 3160
+  }
+}

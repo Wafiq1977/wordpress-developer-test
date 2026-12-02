@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Similarity: ~92%**\n\nRemaining meaningful visual differences (by impact):\n\n1. **Portfolio card thumbnails (Our Work section)** — Reference shows photographic screenshots inside browser-frame cards with visible traffic metrics overlaid; yours shows empty dark browser frames with no images, making cards look hollow and much shorter in visual weight.\n2. **Hero background glow** — Reference has a distinct horizon-like green light streak / grid-floor perspective effect at the hero's base; yours has a flatter, softer ambient glow without that horizon grid detail.\n3. **Hero typography size/weight** — Reference headline appears larger and more condensed relative to the form column; yours is slightly smaller with more whitespace, changing the hero's visual balance.\n4. **Pricing card 3D illustrations** — Reference has larger, brighter glowing 3D graphics; yours are dimmer/smaller inside darker tiles.\n5. **Process card layout** — Reference cards appear denser with icons top-left and text filling the tile; yours adds visible step numbers (01–05) and arrow connectors, giving a different rhythm.\n6. **Nav pill/badge styling** — Reference nav highlights differ slightly (glow on active item); minor.\n7. **Overall vertical rhythm** — Your spacing between sections is slightly tighter, making the page shorter proportionally.\n\nEverything else (colors, section order, layout structure, footer, stats, trust badges) matches well.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708635,
+  "id": "2026112623570634c10e46e3ef4087",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "2026112623570634c10e46e3ef4087",
+  "usage": {
+    "completion_tokens": 290,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 8096,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 8386
+  }
+}

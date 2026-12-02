@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# Transcription\n\n## Section: Why Choose Us\n\n**Built for businesses that need results, not just a website**\n\n*(six feature cards with icons, small text largely unreadable):*\n\n1. **Free SEO [?]**\n   - [?] ... [?] ... [?] ...\n\n2. **10+ Years Combined Experience**\n   - [?] ... [?] ... [?] ...\n\n3. **Live In 7 Days**\n   - [?] ... [?] ... [?] ...\n\n4. **Growth Support Included**\n   - [?] ... [?] ... [?] ...\n\n5. **Pay When You're Happy**\n   - [?] ... [?] ... [?] ...\n\n6. **Fully Managed**\n   - [?] ... [?] ... [?] ...\n\n## Section: Pricing\n\n**Pick a package, or tell us what you need**\n\n[?] ... [?] ... [?] ...\n\n- [?] [?]\n- [?] [?] [?]\n\n*(speech bubble box on right):*\n- [?] ... [?] ...\n- **[?] x $500[?] [?][?][?][?]**\n\n## Pricing Cards\n\n**Card 1:**\n- **$899** [?] [?]\n- ✓ [?] [?] [?]\n- ✓ [?] [?] [?]\n- ✓ [?] [?] [?]\n- ✓ [?] [?] [?]\n- ✓ [?] [?] [?]\n\n**Card 2:**\n- **$1,999** [?] [?]\n- ✓ [?] [?] [?] [?]\n- ✓ [?] [?] [?] [?]\n- ✓ [?] [?] [?] [?]\n- ✓ [?] [?] [?] [?]\n- ✓ [?] [?] [?] [?] [?]\n- ✓ [?] [?] [?] [?]\n\n*(green ribbon/badge top-right of card 2):* [?] [?] [?]\n\n---\n\n*Note: Most small body text, feature list items, and card sub-labels are too low-resolution/blurry to transcribe reliably and are marked [?]. The clearly legible text is: \"Built for businesses that need results, not just a website\", \"Pick a package, or tell us what you need\", \"$899\", \"$1,999\", and the checkmark bullets.*",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708075,
+  "id": "202611262347474dc2ee3fb4f14d2d",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202611262347474dc2ee3fb4f14d2d",
+  "usage": {
+    "completion_tokens": 482,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1807
+  }
+}

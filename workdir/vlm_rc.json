@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The green diagonal ribbon shows the text \"PICKED\", reading diagonally from top-left to bottom-right.\n\nYes, a letter appears cut off: the first letter \"P\" at the top edge of the ribbon is partially clipped by the card's upper boundary — only part of it is visible, so it reads more like \"ICKED\" with a partial \"P\". The rest of the letters (I-C-K-E-D) are fully visible.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795713481,
+  "id": "20261127011758fb100787290643dd",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261127011758fb100787290643dd",
+  "usage": {
+    "completion_tokens": 93,
+    "completion_tokens_details": {
+      "reasoning_tokens": 92
+    },
+    "prompt_tokens": 480,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 573
+  }
+}

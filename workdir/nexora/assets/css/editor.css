@@ -1,0 +1,33 @@
+/*
+ * Editor-canvas tweaks (loaded after main.css inside the block editor).
+ */
+
+.editor-styles-wrapper {
+	background: var(--nx-bg, #070d08);
+}
+
+/* The hero art is decorative on the front end; keep it compact in the canvas. */
+.editor-styles-wrapper .nx-hero-art {
+	position: relative;
+	inset: auto;
+	min-height: 120px;
+	max-height: 180px;
+	border-radius: 12px;
+	border: 1px solid var(--nx-border, rgba(74, 222, 128, 0.14));
+	margin-bottom: 20px;
+}
+
+.editor-styles-wrapper .nx-hero-home::before {
+	display: none;
+}
+
+.editor-styles-wrapper .nx-section {
+	opacity: 1 !important;
+	transform: none !important;
+}
+
+/* Full-bleed sections shouldn't overflow the canvas. */
+.editor-styles-wrapper .wp-block-group.nx-section {
+	margin-top: 0;
+	margin-bottom: 0;
+}

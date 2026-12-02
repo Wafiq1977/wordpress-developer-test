@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# Character-by-Character Best Guess Report\n\n**Honesty note up front:** This image is extremely blurred — small text is genuinely unreadable. Below are my best inferences based on visible shapes, word lengths, and standard agency-site conventions. Low-confidence items are marked with (?).\n\n## 1) Logo\nThe logo area appears blank/very dark in this crop — I cannot discern any brand name characters. Cannot confirm if it's WebX, DevHub, Pixol, Nexa, or anything else.\n\n## 2) Nav menu items (partially readable)\nReading left to right, shapes suggest:\n- **HOME**\n- **SERVICES**\n- **PORTFOLIO** (could be \"PORTFOLIO\")\n- **PRICING**\n- **ABOUT ME** (or \"ABOUT US\")\n- **BLOG**\n- **CONTACT**\n- Green button: **GET A QUOTE »** (short text, matches later button)\n\n## 3) Eyebrow text above headline\nGreen, short line — possibly \"**WELCOME TO [BRAND NAME] — AGENCY**\"? Unreadable; length suggests ~4–5 words with a separator.\n\n## 4) Main headline (readable!)\n**\"WE BUILD, SHIP AND GROW YOUR DIGITAL BUSINESS\"**\n- \"BUILD\" in green, \"SHIP\" in blue, rest in white.\n\n## 5) Hero paragraph\nUnreadable. Length suggests 3 lines mentioning things like \"websites, campaigns, custom platforms and mobile apps — engineered with … agility\". Low confidence.\n\n## 6) Three bullet points (mostly unreadable)\n- Bullet 1 (~8 words): possibly \"**Dedicated build sprint, ships in phases**\"? \n- Bullet 2: possibly \"**Daily/direct messaging, no clingy ties**\"? \n- Bullet 3: contains \"F...T\" — possibly \"**PM + POST ... support included**\"?\nAll low confidence; word-count shapes only.\n\n## 7) Form fields (right card — \"Get Your Free Quote\" is readable)\n- Small eyebrow above title: unreadable, ~3–4 words.\n- Sub-line: unreadable.\n- Red small line: likely a validation/urgency note, unreadable.\n- **Field 1 label:** short — \"**Name**\" (?); placeholder ~3 words.\n- **Field 2 label:** short — \"**Email**\" (?); placeholder looks like \"you@example.com\" length.\n- **Field 3 label:** two words, green tint — possibly \"**Phone / WhatsApp**\"; placeholder ~2 words.\n- **Field 4 label:** longer, two-part — possibly \"**What are you looking for?**\" or \"**Budget & Timeline**\"; placeholder ~2–3 words.\n- **Field 5 label:** \"**Message**\" (?); placeholder ~5–6 words, e.g. \"Tell us a bit about your project...\" (?)\n- **No visible dropdown options** — I don't see a select/chevron element clearly.\n\n## 8) Button texts\n- Form submit (green): ~6–7 words — possibly \"**Yes, I Want My Free Quote »**\" (?)\n- Hero primary: **GET A PACKAGE NOW** (shape-consistent)\n- Hero secondary: **TALK TO US INSTEAD** (?)\n- Bottom cut-off text: \"Fast, so, and bu… get today. We…\" — unreadable fragment.\n\n**Confidence summary:** Headline and nav layout are high confidence; logo, bullets, labels, and placeholders are low-confidence shape-matched guesses.",
+        "reasoning_content": "Blurred image; best guesses with honesty.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795662370,
+  "id": "20261126110550ce4216c583d54074",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261126110550ce4216c583d54074",
+  "usage": {
+    "completion_tokens": 753,
+    "completion_tokens_details": {
+      "reasoning_tokens": 9
+    },
+    "prompt_tokens": 3250,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 4003
+  }
+}

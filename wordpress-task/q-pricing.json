@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**1) Card internal layout:** Both cards are horizontal/wide. Each has a 3D illustration on the **left** (card 1: layered isometric stack with a hexagon icon; card 2: 3D bar-chart/growth graphic with an arrow), and the price sits on the **right side at the top**, next to the illustration. Below the price is the feature list, and a full-width bright green CTA button (\"buy this package\") at the bottom right area.\n\n**2) Ribbon:** Yes — the right card has a **diagonal ribbon in the top-right corner**, running corner-to-corner at ~45°, bright green with dark text reading approximately \"Most Popular\" (label too blurry to read exactly). It's clipped by the card's corner.\n\n**3) Features:** Two columns of features per card. Left card: 3 per column (6 total). Right card: 3 per column left, ~3–4 per column right (~6–7 total, one longer wrapping item). Each item has a small checkmark.\n\n**4) Info/chat pill:** A wide rounded rectangle with a glowing green border, top-right of the section aligned with the heading. Inside: a circular chat icon on the left, then two lines of text — a smaller green line (\"like a website in a studio you created\") and a bolder larger white line that appears to be a question/CTA (\"Got a custom app idea?\").",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708360,
+  "id": "20261126235234da09be82b1ab4b02",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261126235234da09be82b1ab4b02",
+  "usage": {
+    "completion_tokens": 303,
+    "completion_tokens_details": {
+      "reasoning_tokens": 302
+    },
+    "prompt_tokens": 2334,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2637
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# Extracted Text — Middle Section (Best Effort)\n\n⚠️ Note: The image is low-resolution, so some smaller body text is blurred. I transcribe what's legible and mark uncertainty.\n\n---\n\n## Section 1: Services Cards (Top Row — 6 cards)\n\n**Heading:** \"End-to-**end Builder**, not just design files\"\n- \"End-to-end\" = WHITE, \"Builder\" = GREEN (rest white)\n\n**Subheading (blurred, partially legible):** \"I help organize team, then wireframe, build, and improve it so you can build — like everything build a real product. If [unclear] paying a [unclear]\"\n\n**Card titles (all with small green terminal-style icons at left, 6 equal-width dark cards with subtle green-tinted borders):**\n1. \"**Custom Web Development**\" (uncertain; likely \"Custom Web Development\" — first words appear green, rest white)\n2. \"**Green,Profit Rate Web**\" (likely \"Green-Print Rate Web\" / blurred — card body: \"I will likely your Customer to secure on-end plan, and building [unclear]\")\n3. \"**5-Culture Rates**\" (likely \"5-Culture Rates\" — body blurred)\n4. \"**Mobile App Prototypes**\" (\"Prototypes\" appears green; body: \"Branding with sense of detail and grow a website with some easier style and the plan your [unclear] digital [unclear]\")\n5. \"**Job 4-Great Dense 20**\" (likely blurred; \"Dense\" appears green)\n6. \"**Hosting & Support**\" (body: \"Plans place is not a color computer plan, will be able to a server on hosting.\")\n\n**Card layout:** 6 cards in one horizontal row, each dark near-black with faint green border, small square green-outlined icon top-left, bold title, 2–3 lines of tiny grey/white body text.\n\n---\n\n## Section 2: Process (\"Our Process\")\n\n**Small green label above heading:** \"[unclear] Process\" (green, small)\n\n**Heading:** \"**From first message** to **live site** █\" (blinking-cursor block)\n- \"From first message\" = WHITE, \"to\" = WHITE, \"live site\" = GREEN, followed by a green cursor block\n\n**Step cards (5 cards left→right, connected by a faint horizontal arrow/line):**\n1. \"**Discovery**\" — body (blurred): \"A deep dive to understand your goal and needs, quick prioritized [unclear]\"\n2. \"**Content & Brand**\" — body: \"I'll send 24-and will plan will share fully decide help get that all built [unclear] deal.\"\n3. \"**Design**\" — body: \"You'll see personal design tailored to your vision and I'll seek with our mind.\"\n4. \"**Build & Polish**\" — body: \"A secured and tab system find and detail that includes you write great newscast.\"\n5. \"**Launch**\" — body: \"We'll fix the new is not (live start and fixed and just it works for different support [unclear] the same.\"\n\n**Layout:** Each card has a small green square icon in a bordered box top-left, white bold title, then tiny grey paragraph. Connected by a thin green/grey line with arrow chevrons between cards.\n\n---\n\n## Section 3: Benefits\n\n**Small green label:** \"Why [unclear]\" (green, tiny)\n\n**Heading:** \"**Built for businesses** that need **results**, not just a website\"\n- \"Built for businesses\" = WHITE, \"results\" = GREEN, remainder WHITE\n\n**Benefit items (6 items in a single row inside one large bordered panel, each with a green hexagonal/circular outlined icon):**\n1. \"**From MVP**\" — body blurred\n2. \"**B2B [unclear] Components Experience**\" — body blurred\n3. \"**Landing in 5 days**\" (\"5 days\" appears green) — body blurred\n4. \"**Google Support Included**\" — body: \"Your [unclear] is could be included everything basic like google, you're got everything [unclear]\"\n5. \"**Pay When You're Happy**\" — body: \"Revision feel [unclear] doesn't be [unclear] be your [unclear]\"\n6. \"**Post-Launch**\" — body: \"Push of the errors in a green/teal copy by a part at the project [unclear]\"\n\n**Layout:** One wide dark panel with faint green border containing 6 columns; each column: green hex icon centered, bold white title, tiny grey multi-line text.\n\n---\n\n## Bottom edge\nTwo small faint text fragments in bottom-left corner (illegible, likely footer/decoration) and a tiny dark strip bottom-center.\n\n---\n\n**Color summary:** Green words = \"Builder\", \"live site\", \"results\", \"5 days\" (partially), small section labels (\"Process\", \"Why...\"), all icons and borders. Everything else = white/grey on near-black background.",
+        "reasoning_content": "Low-resolution image; transcribe best effort with uncertainty notes.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795710129,
+  "id": "202611270021421d1a1285c73f4b7a",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202611270021421d1a1285c73f4b7a",
+  "usage": {
+    "completion_tokens": 1081,
+    "completion_tokens_details": {
+      "reasoning_tokens": 12
+    },
+    "prompt_tokens": 496,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1577
+  }
+}

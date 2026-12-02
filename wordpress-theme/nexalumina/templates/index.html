@@ -1,0 +1,30 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"nx-main nx-page-pad","layout":{"type":"constrained","contentSize":"780px"}} -->
+<main class="wp-block-group nx-main nx-page-pad">
+<!-- wp:heading {"level":1,"className":"nx-page-title"} -->
+<h1 class="nx-page-title">Blog</h1>
+<!-- /wp:heading -->
+
+<!-- wp:query {"queryId":0,"query":{"perPage":6,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true}} -->
+<!-- wp:post-template -->
+<!-- wp:group {"className":"nx-post-card"} -->
+<div class="wp-block-group nx-post-card">
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","style":{"border":{"radius":"12px"}}} /-->
+<!-- wp:post-title {"isLink":true,"className":"nx-post-title"} /-->
+<!-- wp:post-date {"className":"nx-post-date"} /-->
+<!-- wp:post-excerpt {"className":"nx-post-excerpt","excerptLength":28} /-->
+</div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination {"className":"nx-pagination"} -->
+<!-- wp:query-pagination-previous /-->
+<!-- wp:query-pagination-numbers /-->
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination -->
+<!-- /wp:query -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

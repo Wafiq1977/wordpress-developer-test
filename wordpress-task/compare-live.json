@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Meaningful differences (by importance):**\n\n1. **Hero background effect missing** — Reference has a distinctive green perspective \"horizon/grid\" glow behind the hero text (a sci-fi light-beam/floor effect with scanlines). Your implementation only has a soft radial glow; the grid-horizon effect is absent.\n\n2. **Hero layout proportions** — In the reference, the hero content column and the quote form are more balanced but the form is noticeably **narrower (~40% width)** and more compact; in yours the quote form is wider and taller, pushing the hero section height much larger overall.\n\n3. **Overall vertical spacing** — Your page is significantly more airy: larger gaps between sections and larger section padding. The reference is much more compact/dense (sections sit closer together, e.g., services cards almost touch the process section).\n\n4. **Header** — Reference nav appears centered as one tight group with the logo not clearly visible on the left; your header shows a large logo block on the left and nav pushed right, changing the header balance.\n\n5. **Process cards** — In the reference, cards have arrows between them but also appear slightly narrower with tighter gaps; in yours arrows plus number badges take more room, making cards wider/sparser.\n\n6. **Why-choose-us container** — Reference places the 6 items inside a single bordered box with visible vertical dividers between each item; yours has the box but dividers are much fainter/less visible.\n\n7. **Portfolio carousel** — Reference shows visible prev/next arrow circles vertically centered at the edges and cards filled edge-to-edge; yours has arrows but the cards are mostly empty dark space (taller empty area) — even ignoring imagery, card height/proportions differ.\n\n8. **Results stats section** — In the reference, the stat cards (2×2) sit tighter to the left text column and the stat values are white/green; yours uses blue/cyan numbers for some stats (#1, 41, 12 appear cyan vs green/white in reference).\n\n9. **Footer** — Your footer is taller with larger spacing between the four columns and a prominent bottom bar; the reference footer is more compact with columns closer together.\n\nEverything else (section order, card counts per row, pricing 2-card layout, security 6-card row) matches.",
+        "reasoning_content": "Compare layouts. Differences:\n\n1. Hero quote form: reference is narrower/smaller, hero content narrower; implementation form is wider and taller. Minor.\n2. Reference hero has grid/horizon glow background effect (green perspective grid light) — implementation has softer glow only.\n3. Section order: reference order: services, process, why choose, pricing, portfolio, security, results, footer — same. OK.\n4. Portfolio cards: reference shows 5 cards with images; implementation cards mostly empty. Ignore image-content but empty cards maybe fine.\n5. Card counts: services 6 vs 6, process 5 vs 5, why choose 6 vs 6, security 6 vs 6. Pricing 2 vs 2. Results stats grid: reference 2x2 vs implementation 2x2 — same.\n6. Why-choose section: reference has boxed container with divider lines between items; implementation items in one box with dividers too.\n7. Reference nav logo appears without text? Reference header no logo left visible... it has logo maybe. Minor.\n8. Spacing: implementation has larger vertical spacing; reference more compact. Also implementation footer taller.\n9. Reference has green horizontal glow band under hero; implementation has it too.\n\nList concise differences.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708420,
+  "id": "20261126235321b96627f592174b51",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261126235321b96627f592174b51",
+  "usage": {
+    "completion_tokens": 745,
+    "completion_tokens_details": {
+      "reasoning_tokens": 260
+    },
+    "prompt_tokens": 8982,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 9727
+  }
+}

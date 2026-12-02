@@ -1,0 +1,15 @@
+/*
+Theme Name: NexaLumina
+Theme URI: https://example.com/nexalumina
+Author: Wafiq
+Author URI: https://example.com
+Description: Custom dark "digital agency" theme for the WordPress Developer test. 100% dynamic: all page content is managed via Pages + ACF fields, global appearance (logo, colors, typography) via Appearance > Customize. No hardcoded content.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+Text Domain: nexalumina
+*/
+
+/* Main styles are in assets/css/main.css (enqueued in functions.php) */

@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "## 1) Comparison\n\n**Section order** — Matches almost exactly:\n1. Nav (logo, HOME/SERVICES/PORTFOLIO/PRICING/ABOUT US/BLOG/CONTACT, green CTA + chat icon) ✅\n2. Hero: \"// WEB DEVELOPMENT AGENCY\" eyebrow, \"WE BUILD, SHIP AND GROW YOUR DIGITAL BUSINESS\" with green/blue highlights, 3 checkmark bullets, two CTAs + \"Get Your Free Quote\" form panel on right ✅\n3. \"// WHAT WE DO\" — End-to-end builds, 6 service cards ✅\n4. \"// OUR PROCESS\" — From first message to live site▊, 5 steps ✅\n5. \"// WHY CHOOSE US\" — Built for businesses that need results, 6 items ✅\n6. \"// PRICING\" — $899 Starter / $1,899 Business (with \"MOST POPULAR\" badge), WhatsApp chat card ✅\n7. \"// OUR WORK\" — portfolio carousel with stats (+560%, +298%, +105%, etc.) ✅\n8. \"// SECURITY & TRUST\" — Your data and payment are handled properly, 6 cards ✅\n9. \"// OUR RESULTS\" — stats grid (#1, 41, +156%, 12) ✅\n10. Footer (Quick Links / Our Services / Contact Us + socials) ✅\n\n**Colors & vibe** — Dark near-black background, neon green (#4ade80-ish) accents, mono/technical typography, glow effects, green CTA buttons — all faithfully reproduced. The hero background glow is subtler in yours; the reference has a stronger green horizon glow under the hero text.\n\n**Layout** — Two-column hero, 3-col card grids, 2-col pricing, stat grid 2×2 — all consistent.\n\n## 2) Similarity: **92/100**\n\n## 3) Differences / minor misses\n\n- **Hero background glow**: reference has a prominent green light flare in the middle of the hero; yours is much dimmer.\n- **Hero bullet text**: reference mentions \"Launch in 7 days\"; yours says \"live as fast as 7 days\" — wording differs slightly, and reference's third bullet is \"Post-launch support & maintenance included\" vs yours similar — fine.\n- **Pricing card checklists**: reference shows ~6 items per card including \"SEO-friendly setup\" etc. — yours matches, but the Business card's green border/glow looks slightly weaker than the reference's highlighted frame.\n- **Portfolio section**: reference shows 4–5 cards visible in the carousel with photos of people; yours shows 3 larger cards — carousel density differs (partly a responsive artifact, acceptable).\n- **Why Choose Us layout**: reference has 6 items in a single row of small columns; yours splits 3+3 rows — minor structural difference.\n- **Security section**: reference shows a large green shield graphic left of the heading; yours has a small centered shield icon.\n- **Footer**: reference contact column has phone +62, email, hours — matches; yours adds \"JAKARTA, INDONESIA\" — fine. Reference footer lacks a visible copyright bar text (yours adds \"© 2025\" and \"Built with ▲ by ...\" line) — harmless addition.\n- **Results section badges**: reference has pill badges (Performance-First Builds, etc.) — yours includes them ✅ but styling slightly differs.\n\nNothing major is missing — it's a very faithful rebuild.",
+        "reasoning_content": "Compare. Very close match. Score ~90-93.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795663295,
+  "id": "20261126112114c85685bdcae4453a",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261126112114c85685bdcae4453a",
+  "usage": {
+    "completion_tokens": 749,
+    "completion_tokens_details": {
+      "reasoning_tokens": 12
+    },
+    "prompt_tokens": 4223,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 4972
+  }
+}

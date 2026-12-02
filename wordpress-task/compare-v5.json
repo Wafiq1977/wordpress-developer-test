@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Score: ~92%**\n\nStructure, colors, sections, and layout all match closely (hero + quote form, 6 service cards, 5-step process, 6 benefit tiles, two pricing cards, portfolio carousel, 6 trust badges, stats block, footer).\n\nRemaining differences by impact:\n\n1. **Hero background** — Reference has a stronger glow/grid horizon effect; yours is darker/subtler.\n2. **Pricing card artwork** — Reference tier thumbnails look slightly larger/glowier with more neon emphasis; yours are dimmer.\n3. **Portfolio card style** — Reference cards have brighter stat bars/badges under images; yours are more muted.\n4. **Section label styling** — `// LABEL` eyebrows slightly dimmer/less prominent in yours.\n5. **Footer layout** — Reference footer appears wider-spaced columns; yours slightly tighter (minor).\n\nOverall an excellent visual match.",
+        "reasoning_content": "Compare sections: all match. Score ~92%.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708824,
+  "id": "202611270000171ecca0db04674c40",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202611270000171ecca0db04674c40",
+  "usage": {
+    "completion_tokens": 198,
+    "completion_tokens_details": {
+      "reasoning_tokens": 10
+    },
+    "prompt_tokens": 7993,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 8191
+  }
+}

@@ -1,0 +1,21 @@
+/*
+Theme Name: NexaLumina
+Theme URI: https://nexalumina.com
+Author: NexaLumina Team
+Author URI: https://nexalumina.com
+Description: Dark "terminal / hacker" style digital agency block theme. Every landing-page section (Hero with quote form, Services, Process, Why Us, Pricing, Case Studies, Security, Results & KPI) ships as an editable block pattern — no content is hardcoded in templates. Global settings (logo, accent colors, WhatsApp number and contact details) are managed from the Customizer. On activation the theme auto-creates a "Home" page pre-filled with all patterns and sets it as the static front page.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: nexalumina
+Tags: blog, one-column, custom-logo, custom-menu, featured-images, block-patterns, dark, portfolio, translation-ready
+*/
+
+/*
+ * All front-end styling lives in assets/css/main.css
+ * (enqueued from functions.php together with Google Fonts).
+ * This file only carries the WordPress theme header above.
+ */

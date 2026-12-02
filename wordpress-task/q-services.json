@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**1) Cards in one row:**\nThere are **two different sections**:\n- The top section (\"From first message to live site\") has **5 cards side by side in one row** (Discovery, Content & Brand, Design, Build & Publish, Launch).\n- The bottom section (\"Built for businesses that need results...\") has **6 cards side by side in one row** (Free SEO, 15+ Years, Live in 7 Days, Ongoing Support, Pay When, Everything Managed).\n- So neither \"6 per row\" nor \"3×2\" — it's a 5-card row and a 6-card row.\n\n**2) Card internal layout:**\n- **Top section cards:** icon at the **top-left corner** of the card (a green document icon, with a second decorative green line-icon to its right), title below the icon, then **3 lines of description text**.\n- **Bottom section cards:** icon **centered at the top** inside a hexagonal badge, then a centered bold title (1–2 lines) and centered description text beneath.\n\n**3) Section heading position:**\nBoth headings are **centered** on the page, each with a small green eyebrow/label above it (e.g. \"OUR PROCESS\", \"WHY CHOOSE US\").\n\n**4) Arrows:**\nYes — in the top (process) section there are small **green arrows/chevrons between cards**, connecting each card to the next (indicating a step-by-step flow). The bottom section's cards have no arrows.",
+        "reasoning_content": "Two sections. Top row: 5 cards. Bottom row: 6 cards.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708329,
+  "id": "2026112623520252a6748a9cff415b",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "2026112623520252a6748a9cff415b",
+  "usage": {
+    "completion_tokens": 342,
+    "completion_tokens_details": {
+      "reasoning_tokens": 17
+    },
+    "prompt_tokens": 2393,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2735
+  }
+}

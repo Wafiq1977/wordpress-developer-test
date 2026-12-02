@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The image shows:\n\n- Top bar (dark): \"Howdy, mochwafiqzna\" in white text, next to a circular avatar icon.\n- Below: a bright green rounded button reading **\"GET A QUOTE →\"** (with an arrow icon).\n- To its right: an outlined icon button with an envelope/mail symbol.\n\nNo diagonal ribbon is visible in this image — it may be cropped out. All visible text is fully readable; the username \"mochwafiqzna\" is cut off at the right edge, so the full name may extend beyond view.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795713710,
+  "id": "20261127012147adffdf3775214ee0",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261127012147adffdf3775214ee0",
+  "usage": {
+    "completion_tokens": 121,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 385,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 506
+  }
+}

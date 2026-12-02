@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Based on the crop (image is quite low-resolution/blurred, so some text is approximate):\n\n1) **Background effect:** Yes — there's a dark, starfield/particle background with a **bright green lens-flare/horizon glow** located in the **center of the hero area, behind and to the left of the form**, roughly at mid-height (around the bullet list). It appears as a glowing green light burst with radiating streaks/particles, not a full-width perspective grid floor. There are also scattered small particles/bokeh across the dark hero. The area below (services cards row) is plain black.\n\n2) **Form card:** A dark (near-black) card with a **subtle thin light/greenish border** and a soft glow. Corners appear **slightly rounded (small radius, roughly 8–12px)**. At the top of the card there's a **header/label area** (a small heading above the first field — partially cut off in the crop).\n\n3) **Fields, top to bottom** (labels are blurry; best reading):\n   - A field at the very top (cut off — likely Name) with a placeholder-like hint\n   - **\"Email\"** label — input with placeholder like *\"you@company.com\"*\n   - **\"Project budget\"** label — a select/input showing something like *\"USD\"*\n   - **\"What are you building?\"** label — input with placeholder like *\"Your website/app...\"*\n   - **\"Services\"** label — a larger **textarea** with placeholder text (multi-line, e.g. *\"Tell us a bit about your project...\"*)\n\n4) **Submit button:** Bright **green (neon/lime green) filled button, full width** with dark text reading approximately **\"Yes, I Want My Free Quote →\"**. Below it is small fine-print text (two lines, likely a privacy/no-spam note).\n\n5) **Text above the form title:** The card's top is cut off by the crop; there appears to be a **small heading/label line at the top of the card** above the first field, but it's not legible. Above the card itself (page level) there's no other visible small label in this crop — the hero heading \"GROW YOUR DIGITAL BUSINESS\" is on the left column, not above the form.",
+        "reasoning_content": "Image is low-res/blurry. Answer honestly with what's visible.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708354,
+  "id": "20261126235223abf3db5e4548495b",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261126235223abf3db5e4548495b",
+  "usage": {
+    "completion_tokens": 510,
+    "completion_tokens_details": {
+      "reasoning_tokens": 15
+    },
+    "prompt_tokens": 2763,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 3273
+  }
+}

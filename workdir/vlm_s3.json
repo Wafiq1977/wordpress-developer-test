@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# Extracted Text — Lower-Middle Section (Dark Terminal-Style Site)\n\n**Important caveat:** The screenshot is very low resolution, so much of the body text is blurry/pixelated. Below is what is legible; where text is unreadable I've noted it as [illegible] rather than inventing content.\n\n---\n\n## Section 1: Pricing — \"Pick a package\"\n\n**Small label (top left):** small green monospace tag, reads like `[ PRICING ]` (blurry)\n\n**Heading:**\n- **WHITE:** \"Pick a package, or tell us\" \n- **GREEN:** \"what you need\"\n\n**Sub-paragraph:** 2 lines of small grey/white blurry text — [illegible]\n\n**Two checklist lines below paragraph**, each with a small icon:\n- Green text: \"W... Low [something]... in one or three day\" (partially legible)\n- Green/orange text: \"B... a special build w...\" (partially legible)\n\n**Right-side CTA card (green-bordered rounded box):**\n- Icon (green) on left\n- Small green text line: something like \"No bloat, no upsells...\" [mostly illegible]\n- **WHITE bold text:** \"Get a studio quote →\" (reads \"Set a studio quote-e\" due to blur)\n\n---\n\n## Pricing Card 1 (left)\n- Left: isometric glowing-green layers/stack illustration\n- **GREEN large price:** \"$899\" followed by small green text \"package\" / label (blurry, appears \"Vibes\" or \"starter\")\n- Checklist (two columns, ~6 items, each with green check icon; items are blurry):\n\nColumn A (approximate):\n- ✓ \"General website...\" [illegible]\n- ✓ \"...pages / sections\" [illegible]\n- ✓ \"1D component site\" (possibly \"10 component site\")\n\nColumn B (approximate):\n- ✓ \"...page animations\"\n- ✓ \"Responsive build\"\n- ✓ \"...ility for ... block\" \n\n**Green button (full width):** \"→ Buy this package\" (text blurry)\n\n---\n\n## Pricing Card 2 (right)\n- Left: glowing green 3D bar-chart illustration with upward arrow\n- **GREEN large price:** \"$1,999\" + small green text label \"business\" (blurry)\n- Checklist, two columns (~6 items, blurry):\n\nColumn A (approximate):\n- ✓ \"Fully responsive design\"\n- ✓ \"...\"\n- ✓ \"Design & lights of bot...\" \n\nColumn B (approximate):\n- ✓ \"...ional animations\"\n- ✓ \"... custom work / months\"\n- ✓ \"... expanded e... / ongoing...\" \n\n**Diagonal green ribbon badge in top-right corner of card** with dark text — [illegible]\n\n**Green button (full width):** \"→ Buy this package\" (blurry)\n\n---\n\n## Section 2: Case Studies (carousel)\n\n**Heading line (centered, above cards):** small white/grey monospace text, blurry — reads approximately: \"Take our best converting... sites, ...ness, and ... real result...\" [illegible]\n\n**Carousel:** horizontal row of 5 case-study cards, each with a dark photo image on top, tag line, title, a **large percentage stat**, and a small caption. Left/right arrows (‹ ›) on edges.\n\nCard 1:\n- Tag (green small text): \"...03 ... ONLINE\" (blurry)\n- WHITE title: \"[illegible]... systems\"\n- **GREEN stat: \"+560%\"** (blurry, could be +360%)\n- Grey caption: \"in just months\" (blurry)\n\nCard 2:\n- Tag: green \"...BRAND\" (blurry)\n- WHITE title: \"...RENOVATION CREW\" (blurry)\n- **GREEN stat: \"+238%\"**\n- Grey caption: \"...more leads\" (blurry)\n\nCard 3:\n- Tag: green \"...B2B SaaS\" (blurry)\n- WHITE title: \"...SUMMIT PITCH...\" (blurry)\n- **GREEN stat: \"+160%\"**\n\nCard 4:\n- Tag: green \"...wellness\" (blurry)\n- WHITE title: \"...clinic...\" (blurry)\n- **GREEN stat: \"+120%\"**\n- Grey caption: \"...bookings increase\" (blurry)\n\nCard 5:\n- Tag: green \"...EXPORT\" (blurry)\n- WHITE title: \"...EQUIPMENT FLOW\" (blurry)\n- **GREEN stat: \"+110%\"**\n\n*(All card titles/stats are partially legible only; percentages appear to be +560%, +238%, +160%, +120%, +110% but low resolution makes exact digits uncertain.)*\n\n---\n\n## Section 3: Trust / Security banner\n\n**Small green label:** \"[ SECURITY & PAYMENTS ]\" style monospace tag (blurry)\n\n**Heading (centered):**\n- **WHITE:** \"Your **data**\" \n- **GREEN:** \"and payment\"\n- **WHITE:** \"are handled properly\"\n\n**Sub-line (small grey, one line):** \"...your content in the studio vault...\" [illegible]\n\n**Below:** a row of ~6 glowing green shield/lock icon tiles (dark rounded squares) — icons only, plus one partially visible card on the left. No legible text on the tiles.\n\n---\n\n## Layout notes\n- Entire section: near-black background (#050705-ish) with green (#39FF6A-style) accents, monospace/terminal typography throughout.\n- Pricing: heading left, quote-CTA box right; two large bordered cards side-by-side with illustrations left, price top-right, 2-column checklists, full-width green CTA buttons.\n- Case studies: centered intro line, 5-card horizontal carousel with edge arrows.\n- Security: centered heading, single small paragraph, then a horizontal strip of icon tiles cut off at the bottom of the screenshot.",
+        "reasoning_content": "The image is low-res; text mostly illegible. I must be honest about legibility while extracting what's readable and noting green vs white.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795710159,
+  "id": "20261127002212e023548aca2f4fd7",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261127002212e023548aca2f4fd7",
+  "usage": {
+    "completion_tokens": 1279,
+    "completion_tokens_details": {
+      "reasoning_tokens": 29
+    },
+    "prompt_tokens": 489,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1768
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Similarity: ~88–90%**\n\nStructure, sections, color scheme, and layout match closely. Remaining meaningful differences by impact:\n\n1. **Hero headline colors** — Reference: \"BUILD\" green, \"SHIP\" appears green/blue-ish; yours: \"SHIP\" is distinctly light blue. Minor mismatch in accent assignment.\n2. **Portfolio card images** — Reference cards show darker/mixed-toned imagery; your 4th card has a bright white background (LearnEdge) that stands out more than anything in the reference.\n3. **Section spacing/density** — Reference is noticeably more compact (tighter vertical padding); your version has more whitespace between sections, making the page longer.\n4. **Hero checklist + subtext styling** — Reference bullets sit on a darker panel-like treatment with tighter spacing; yours are plain lines.\n5. **Stats/results section** — Reference metric tiles appear more evenly lit with stronger glow borders; yours are slightly flatter.\n6. **Footer link alignment** — Reference footer columns appear more centered/distributed; yours left-weighted (minor).\n7. **\"MOST POPULAR\" ribbon** — Yours is brighter/more prominent than the reference's subtle corner tag.\n\nText, icons, cards, pricing, and process sections match well — no structural elements missing.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708691,
+  "id": "20261126235802a55f98eb8f364a44",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261126235802a55f98eb8f364a44",
+  "usage": {
+    "completion_tokens": 267,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 8105,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 8372
+  }
+}

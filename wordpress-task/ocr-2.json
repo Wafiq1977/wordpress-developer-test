@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# Transcription\n\n## Top buttons (left)\n- **BUY A PACKAGE NOW**\n- **TALK TO US INSTEAD**\n\n## Top-right card\n- **Yes, I Want My Free Quote →** [?]\n- Small text below: [too unclear to transcribe reliably — appears to be two short lines, possibly \"Replies within 24 hours\" / \"Prices in USD\"] [?]\n\n---\n\n## Services Section\n\n**Heading:** End-to-end builds, not just design files\n*(with \"builds\" highlighted in green, hyphens around it)*\n\n**Subheading:** [?]-one-page websites that [?]s [?] — from first wireframe to [?] that [?]s [?] you a [?]\n\n### Cards (6):\n1. **Custom Web Development** — Description text unclear [?]\n2. **Corporate Profile Sites** — Description text unclear [?]\n3. **E-Commerce Stores** — Description text unclear [?]\n4. **Mobile App Development** — Description text unclear [?]\n5. **UI/UX and Web Flows** — Description text unclear [?]\n6. **Hosting & Support** — Description text unclear [?]\n\n---\n\n## Process Section\n\n**Eyebrow label:** [?] (small green text above heading, unclear) [?]\n\n**Heading:** From first message to live site ▮\n*(with \"live site\" highlighted in green followed by cursor block)*\n\n### Steps (5):\n1. **Discovery** — Description text unclear [?]\n2. **Content & Brand** — Description text unclear [?]\n3. **Design** — Description text unclear [?]\n4. **Build & Develop** — Description text unclear [?]\n5. **Launch** — Description text unclear [?]\n\n---\n\n**Note:** The image resolution is quite low — card titles and headings are transcribed as best readable, but body/description text in every card is too small/blurry to transcribe reliably and is marked [?].",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708063,
+  "id": "20261126234735537f3ccaee4c4125",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261126234735537f3ccaee4c4125",
+  "usage": {
+    "completion_tokens": 417,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1321,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1738
+  }
+}

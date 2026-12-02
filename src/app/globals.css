@@ -1,0 +1,247 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-heading);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  /* Agency theme tokens */
+  --color-agency-green: var(--agency-green);
+  --color-agency-blue: var(--agency-blue);
+  --color-agency-teal: var(--agency-teal);
+  --color-agency-bg: var(--agency-bg);
+  --color-agency-panel: var(--agency-panel);
+  --color-agency-border: var(--agency-border);
+  --color-agency-text: var(--agency-text);
+  --color-agency-dim: var(--agency-dim);
+}
+
+:root {
+  --radius: 0.625rem;
+  /* ===== NexaLumina agency palette (pixel-sampled from reference) ===== */
+  --agency-green: #52de4f; /* neon green accent (sampled #50d840-#5ce04f) */
+  --agency-blue: #6bc6d2; /* cyan accent for "SHIP" (sampled #69c3ce) */
+  --agency-teal: #6bc6d2; /* cyan for secondary stats */
+  --agency-bg: #030804; /* near-black page background (sampled) */
+  --agency-panel: #08110a; /* card/panel background */
+  --agency-border: rgba(82, 222, 79, 0.14); /* green-tinted borders */
+  --agency-text: #dfe5e0; /* primary text (sampled #dbdee1) */
+  --agency-dim: #8a978b; /* muted gray-green text */
+
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: #08110a;
+  --card-foreground: #dfe5e0;
+  --popover: #08110a;
+  --popover-foreground: #dfe5e0;
+  --primary: #52de4f;
+  --primary-foreground: #04160a;
+  --secondary: #0e1810;
+  --secondary-foreground: #dfe5e0;
+  --muted: #0e1810;
+  --muted-foreground: #8a978b;
+  --accent: #0e1810;
+  --accent-foreground: #dfe5e0;
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: rgba(82, 222, 79, 0.14);
+  --input: rgba(82, 222, 79, 0.2);
+  --ring: #52de4f;
+  --sidebar: #08110a;
+  --sidebar-foreground: #dfe5e0;
+  --sidebar-primary: #52de4f;
+  --sidebar-primary-foreground: #04160a;
+  --sidebar-accent: #0e1810;
+  --sidebar-accent-foreground: #dfe5e0;
+  --sidebar-border: rgba(82, 222, 79, 0.14);
+  --sidebar-ring: #52de4f;
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    background-color: var(--agency-bg);
+    color: var(--agency-text);
+  }
+  ::selection {
+    background: rgba(82, 222, 79, 0.3);
+    color: #ffffff;
+  }
+}
+
+/* ===== Agency utility classes ===== */
+.font-heading {
+  font-family: var(--font-heading), ui-monospace, monospace;
+}
+
+.text-glow {
+  text-shadow: 0 0 22px rgba(82, 222, 79, 0.5);
+}
+
+.glow-card {
+  box-shadow:
+    0 0 0 1px rgba(82, 222, 79, 0.38),
+    0 0 30px rgba(82, 222, 79, 0.22),
+    0 0 72px rgba(82, 222, 79, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.grid-pattern {
+  background-image:
+    linear-gradient(rgba(82, 222, 79, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(82, 222, 79, 0.045) 1px, transparent 1px);
+  background-size: 34px 34px;
+}
+
+/* Reference: strong green glow at bottom-center of hero + beam line */
+.hero-glow {
+  background:
+    /* strong wide horizontal band across the middle, like the reference */
+    radial-gradient(ellipse 72% 14% at 52% 56%, rgba(82, 222, 79, 0.28), transparent 72%),
+    radial-gradient(ellipse 95% 22% at 52% 62%, rgba(82, 222, 79, 0.13), transparent 70%),
+    /* green bleed from the left edge behind the headline */
+    radial-gradient(ellipse 26% 60% at 0% 46%, rgba(82, 222, 79, 0.14), transparent 65%),
+    /* bottom center pool */
+    radial-gradient(ellipse 32% 18% at 50% 100%, rgba(82, 222, 79, 0.34), transparent 70%),
+    radial-gradient(ellipse 64% 54% at 50% 100%, rgba(82, 222, 79, 0.2), transparent 66%),
+    /* soft top-right accent behind the form */
+    radial-gradient(ellipse 42% 40% at 74% 24%, rgba(82, 222, 79, 0.14), transparent 62%);
+}
+
+/* Reference: perspective "digital horizon" grid floor — converging grid
+   lines rising from a bright horizon line at the bottom of the hero */
+.hero-horizon {
+  --horizon-y: 88%;
+  background:
+    /* bright horizon beam */
+    radial-gradient(ellipse 58% 8px at 50% var(--horizon-y), rgba(82, 222, 79, 0.7), transparent 75%),
+    radial-gradient(ellipse 80% 40px at 50% var(--horizon-y), rgba(82, 222, 79, 0.16), transparent 70%),
+    /* perspective floor: vertical converging lines */
+    repeating-linear-gradient(90deg, rgba(82, 222, 79, 0.18) 0 1px, transparent 1px 68px),
+    /* perspective floor: horizontal lines getting denser toward horizon */
+    repeating-linear-gradient(0deg, rgba(82, 222, 79, 0.1) 0 1px, transparent 1px 46px);
+  mask-image: linear-gradient(to top, black 0%, rgba(0, 0, 0, 0.6) 16%, transparent 46%);
+  -webkit-mask-image: linear-gradient(to top, black 0%, rgba(0, 0, 0, 0.6) 16%, transparent 46%);
+  transform: perspective(430px) rotateX(58deg) scale(1.7);
+  transform-origin: 50% 100%;
+  opacity: 1;
+}
+
+/* Center light burst behind the form, like the reference lens flare */
+.hero-burst {
+  background:
+    radial-gradient(ellipse 34% 30% at 66% 46%, rgba(82, 222, 79, 0.13), transparent 65%),
+    radial-gradient(ellipse 12% 26% at 66% 46%, rgba(82, 222, 79, 0.2), transparent 70%);
+}
+
+.hero-glow-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(82, 222, 79, 0.85), transparent);
+  box-shadow: 0 0 22px 2px rgba(82, 222, 79, 0.5);
+}
+
+/* Subtle CRT scanlines over hero, like the reference */
+.scanlines {
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(82, 222, 79, 0.028) 0px,
+    rgba(82, 222, 79, 0.028) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+@keyframes blink-cursor {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.cursor-blink {
+  animation: blink-cursor 1.1s step-end infinite;
+}
+
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.float-slow {
+  animation: float-slow 7s ease-in-out infinite;
+}
+
+/* Faint grid texture across the whole page, like the reference */
+.page-grid {
+  background-image:
+    linear-gradient(rgba(82, 222, 79, 0.024) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(82, 222, 79, 0.024) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Custom scrollbar for long lists */
+.custom-scrollbar::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(62, 230, 106, 0.05);
+  border-radius: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(62, 230, 106, 0.3);
+  border-radius: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(62, 230, 106, 0.5);
+}

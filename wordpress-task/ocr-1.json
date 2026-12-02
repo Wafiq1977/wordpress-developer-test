@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Nav menu:**\n- HOME\n- SERVICES\n- PORTFOLIO\n- PRICING\n- ABOUT US\n- BLOG\n- CONTACT\n- Button: GET A QUOTE → [?]\n- (icon button, no text)\n\n**Left side above headline:**\n- WEB [?] SOFTWARE STUDIO — AVAILABLE [?]\n\n**Hero headline:**\n- WE BUILD, SHIP AND GROW YOUR DIGITAL BUSINESS\n\n**Paragraph:**\n- WORDPRESS [?] SOFTWARE [?] CUSTOM PLATFORMS AND MOBILE APPS — ENGINEERED WITH A SECURITY FIRST [?] MINDSET AND AI-ASSISTED [?] BUILD PIPELINE, DELIVERED WITHOUT THE AGENCY [?] OVERHEAD [?]\n\n**Bullet points:**\n- AI-ASSISTED [?] BUILD PIPELINE, BUILT [?] IN PLUGIN [?]\n- DAILY [?] TRANSPARENCY ON EVERY TICKET [?]\n- SSL & [?] GDPR COMPLIANT, NO RETAINERS [?]\n\n**Buttons (bottom):**\n- BUY A PACKAGE NOW [?]\n- TALK TO US DIRECTLY [?]\n\n**Right form:**\n- STEP 01 OF 01 [?] / YOUR INFO [?] (small label above heading)\n- Heading: Get Your Free Quote\n- FAST QUOTE [?] — EXPERTS ARE ONLINE [?]\n- AVG. RESPONSE [?] ... (small line)\n- Label: NAME [?]\n  - Placeholder: YOUR NAME [?]\n- Label: EMAIL [?]\n  - Placeholder: YOU@COMPANY.COM [?]\n- Label: PHONE / WHATSAPP [?]\n  - Placeholder: +44... [?]\n- Label: WHAT ARE YOU LOOKING FOR? [?]\n  - Placeholder: YOUR PROJECT BRIEF [?]\n- Label: BUDGET [?] (approx.)\n  - Placeholder: TELL US A LITTLE ABOUT YOUR PROJECT BUDGET... [?]\n- Button: YES, I WANT MY FREE QUOTE → [?]\n- Small text below: BY CLICKING... [?] — PRIVACY [?] TERMS... [?] (two short lines, unclear)\n\nNote: much of the smaller text is heavily blurred, so several words are best-guess reconstructions marked with [?].",
+        "reasoning_content": "Text is heavily blurred; transcribe with best guesses marked [?].",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708054,
+  "id": "20261126234725b189642dcfa34644",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261126234725b189642dcfa34644",
+  "usage": {
+    "completion_tokens": 489,
+    "completion_tokens_details": {
+      "reasoning_tokens": 14
+    },
+    "prompt_tokens": 1287,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1776
+  }
+}

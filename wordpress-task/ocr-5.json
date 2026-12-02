@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Top badges (partially visible):** [?] [?] [?]e [?] [?] [?]N [?]\n\n**Stats section:**\n- Badge: ⚡ RESULTS\n- Heading: \"Sites we've built consistently **rank**, **convert**, and hold up under **real traffic**\"\n- Body: \"[?] [?] [?] [?] designed [?] [?] [?]ed [?]ed [?] — not traffic of [?]one — not [?] Top 100 [?]one. [?]\"\n- Chips: \"Head [?]-on [?]\" / \"[?] [?] [?]\" / \"[?]he [?]on [?]o\"\n- Stat cards:\n  - 👑 #1 — [?]e [?]on [?]\n  - 🌐 41 — [?] [?] [?]\n  - ↑156% — [?] [?] [?]\n  - 🕐 12 — [?] [?] [?]\n\n**Footer:**\n- Tagline: \"[?] [?] [?] [?]. [?] [?] helps [?] [?]e the digital [?] [?].\"\n- Social icons: Facebook, [?] [?] [?], [?], YouTube, [?] [?]\n\n**QUICK LINKS**\n- Home\n- [?] [?] [?]\n- Portfolio\n- [?] [?]\n- About Us\n- Blog\n- Contact\n\n**OUR SERVICES**\n- Web Development\n- E-Commerce [?] [?]\n- Mobile App Development\n- UI & [?] [?] [?]\n- UI/UX Design\n- Digital Marketing\n- [?] [?] [?]\n- [?] [?] [?]\n\n**CONTACT US**\n- ✉ [?]o@[?] [?] [?] . [?]om\n- ☎ +62 [?] [?] [?] [?] [?]\n- 📍 [?] [?] [?], Indonesia\n- 🕘 [?] [?] - [?] [?] [?] [?] [?] - [?]\n\n**Bottom bar:** [not visible / cut off in image]",
+        "reasoning_content": "Transcribe with [?] marks for unclear words.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795708103,
+  "id": "202611262348124fd42ce83ace4cf0",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202611262348124fd42ce83ace4cf0",
+  "usage": {
+    "completion_tokens": 451,
+    "completion_tokens_details": {
+      "reasoning_tokens": 10
+    },
+    "prompt_tokens": 1280,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1731
+  }
+}

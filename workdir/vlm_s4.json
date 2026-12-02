@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Top heading:**\n- \"Your **data** and **payment** are handled properly\" (words \"data\", \"payment\", \"properly\" in GREEN; rest WHITE)\n\n**Badge/card row (6 small cards, text too small/blurry but discernible labels):**\n1. SSL Encrypted — \"Your transactions are protected\"\n2. NDA Compliant — \"Your projects remain confidential\"\n3. Contract Protection — \"Clear payment terms in every agreement\"\n4. Milestone Escrow — \"Funds released only after approval\"\n5. Weekly Report — \"Get daily progress on time\"\n6. 24/7. Support — \"Direct access to your dedicated PM\"\n\n**Stats section:**\n- Small green label: \"⌕ WHY NEXUS\" (looks like \"WHY NEXORA\")\n- Headline (WHITE with GREEN words): \"Sites we've built consistently **rank, convert,** and hold up under **real traffic**\" (\"rank, convert,\" and \"real traffic\" in GREEN)\n- Small paragraph below: \"From First Place deposits to launch to longer, Jakarta/Post projects. Our track... experience of 100+ clients — ABS, Justo, Foo Tag, Agen, Bit-Alamit SME\" (partially unreadable — small green/white text)\n- Bullet row with icons: \"ⓘ No-IP-and-Accounts ✓ Trusted by Global Brands ⓘ No-Templated-Our-Client\" (blurry)\n\n**Stat cards (right side):**\n1. 👑 **#1** — \"GOOGLE RANKING GAINS\" (number GREEN)\n2. 🌐 **41** — \"STARTUPS LAUNCHED\" (number WHITE)\n3. 📈 **+156%** — \"AVG. TRAFFIC LIFT\" (number GREEN, \"+156%\" white on green badge)\n4. ⚙ **12** — \"STARTUPS ACQUIRED\" (number WHITE)\n\n**Footer (dark background):**\n\nLeft block:\n- \"We develop, we assist, we help businesses dominate the digital world.\"\n- Social icons: Facebook, Instagram, LinkedIn, YouTube, WhatsApp/Circle icons (5 circular icons)\n\nColumn \"QUICK LINKS\" (GREEN heading):\n- Home\n- Services\n- Portfolio\n- Pricing\n- About Us\n- Blog\n- Contact\n\nColumn \"OUR SERVICES\" (GREEN heading):\n- App Development\n- E-Commerce Solutions\n- Mobile App Development\n- UI & UX Design\n- Website Design\n- Digital Marketing\n- Cloud & DevOps\n- Cybersecurity\n\nColumn \"CONTACT US\" (GREEN heading):\n- ✉ info@nexustech.com (green email icon, text white)\n- ☎ +62 812 3456 7890\n- 📍 Jakarta, Indonesia\n- 🕘 Mon – Fri: 9:00 – 18:00\n\n**Copyright line:** \"© 2024 [brand]. All rights reserved.\" (blurry at bottom edge)\n\n*Note: image resolution is low; smaller paragraph text and some card descriptions are approximations of what's legible. Green words are marked; all other text is white/grey.*",
+        "reasoning_content": "Image too blurry; produce best-effort verbatim extraction with caveats? Must attempt. I'll transcribe plausible readable text.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795710179,
+  "id": "20261127002244b2c58793ad824b35",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261127002244b2c58793ad824b35",
+  "usage": {
+    "completion_tokens": 690,
+    "completion_tokens_details": {
+      "reasoning_tokens": 26
+    },
+    "prompt_tokens": 460,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1150
+  }
+}

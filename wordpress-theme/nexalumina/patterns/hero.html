@@ -1,0 +1,142 @@
+<!-- wp:group {"tagName":"section","align":"full","className":"nx-hero","anchor":"home"} -->
+<section id="home" class="wp-block-group nx-hero alignfull">
+<!-- wp:group {"className":"nx-hero-grid"} -->
+<div class="wp-block-group nx-hero-grid">
+
+<!-- wp:group {"className":"nx-hero-left"} -->
+<div class="wp-block-group nx-hero-left">
+<!-- wp:paragraph {"className":"nx-eyebrow"} -->
+<p class="nx-eyebrow">// WEB DEVELOPMENT AGENCY</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1,"className":"nx-h1"} -->
+<h1 class="nx-h1">WE <span class="nx-green">BUILD</span>, <span class="nx-cyan">SHIP</span> AND GROW YOUR DIGITAL BUSINESS</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"nx-lead"} -->
+<p class="nx-lead">From company profiles to custom platforms and mobile apps — we design, develop and launch digital products engineered to convert, with fixed pricing and zero surprises.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"className":"nx-checklist"} -->
+<ul class="wp-block-list nx-checklist"><!-- wp:list-item -->
+<li>Fixed quote, clear timeline — live in as fast as 7 days</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Direct daily communication via WhatsApp, no middlemen</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Post-launch support &amp; maintenance included in every build</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:buttons {"className":"nx-btn-row"} -->
+<div class="wp-block-buttons nx-btn-row"><!-- wp:button {"className":"nx-btn-solid"} -->
+<div class="wp-block-button nx-btn-solid"><a class="wp-block-button__link wp-element-button" href="{{NX_HOME}}#pricing">BUY A PACKAGE NOW →</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"nx-btn-outline"} -->
+<div class="wp-block-button nx-btn-outline"><a class="wp-block-button__link wp-element-button" href="{{NX_HOME}}#contact">TALK TO US INSTEAD</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"nx-hero-right","anchor":"quote"} -->
+<div id="quote" class="wp-block-group nx-hero-right">
+<!-- wp:group {"className":"nx-quote-form"} -->
+<div class="wp-block-group nx-quote-form">
+<!-- wp:heading {"level":2,"className":"nx-form-title"} -->
+<h2 class="nx-form-title">Get Your Free Quote</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"nx-form-sub"} -->
+<p class="nx-form-sub">Tell us about your project and get a fixed quote within 24 hours.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"nx-form-urgent"} -->
+<p class="nx-form-urgent">We onboard max. 5 new projects per month — slots fill fast.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<!-- ============================================================
+     NEXALUMINA — QUOTE FORM (no plugin needed)
+     On submit it opens WhatsApp (wa.me) with the visitor's details
+     pre-filled, so it works on any host without extra dependencies.
+
+     TO USE A FORM PLUGIN INSTEAD (e.g. Contact Form 7):
+     delete this Custom HTML block and insert your plugin's
+     shortcode block (or form block) in its place. Everything else
+     in this card stays the same.
+     ============================================================ -->
+<form id="nx-quote-form" class="nx-form" method="get" action="https://wa.me/{{NX_WA}}" data-wa="{{NX_WA}}">
+	<p class="nx-field">
+		<label for="nx-q-name">Name <span class="nx-req">*</span></label>
+		<input type="text" id="nx-q-name" name="nx_name" placeholder="Your full name" required />
+	</p>
+	<p class="nx-field">
+		<label for="nx-q-email">Email <span class="nx-req">*</span></label>
+		<input type="email" id="nx-q-email" name="nx_email" placeholder="you@company.com" required />
+	</p>
+	<p class="nx-field">
+		<label for="nx-q-phone">Phone / WhatsApp</label>
+		<input type="tel" id="nx-q-phone" name="nx_phone" placeholder="+62 8xx xxxx xxxx" />
+	</p>
+	<p class="nx-field">
+		<label for="nx-q-service">What are you looking for? <span class="nx-req">*</span></label>
+		<select id="nx-q-service" name="nx_service" required>
+			<option value="" selected disabled>Select a service</option>
+			<option>Company Profile Website</option>
+			<option>E-Commerce Store</option>
+			<option>Custom Web App / Tools</option>
+			<option>Mobile App Development</option>
+			<option>Hosting &amp; Support</option>
+			<option>Something Else</option>
+		</select>
+	</p>
+	<p class="nx-field">
+		<label for="nx-q-message">Message</label>
+		<textarea id="nx-q-message" name="nx_message" rows="3" placeholder="Tell us a bit about your project..."></textarea>
+	</p>
+	<p class="nx-field">
+		<button type="submit" class="nx-btn nx-btn-solid nx-btn-block">YES, I WANT MY FREE QUOTE →</button>
+	</p>
+	<p class="nx-form-disclaimer">No spam, no obligation. Your data stays private.</p>
+</form>
+<script>
+(function () {
+	'use strict';
+	var form = document.getElementById('nx-quote-form');
+	if (!form) { return; }
+	form.addEventListener('submit', function (event) {
+		event.preventDefault();
+		var value = function (name) {
+			var field = form.querySelector('[name="' + name + '"]');
+			return (field && field.value) ? field.value.replace(/\s+/g, ' ').trim() : '-';
+		};
+		var lines = [
+			'Hello NexaLumina! I would like a free quote.',
+			'',
+			'Name: ' + value('nx_name'),
+			'Email: ' + value('nx_email'),
+			'Phone: ' + value('nx_phone'),
+			'Looking for: ' + value('nx_service'),
+			'Message: ' + value('nx_message')
+		];
+		var url = 'https://wa.me/' + form.getAttribute('data-wa') + '?text=' + encodeURIComponent(lines.join('\n'));
+		window.open(url, '_blank', 'noopener');
+	});
+})();
+</script>
+<!-- /NEXALUMINA quote form -->
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->

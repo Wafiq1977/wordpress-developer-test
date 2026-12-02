@@ -1,0 +1,33 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// CMS-style page sections: mirrors WordPress "Pages" concept.
+// All visible content lives here (JSON), rendered dynamically by section type.
+model PageSection {
+  id      Int     @id @default(autoincrement())
+  page    String  @default("home") // page slug, e.g. "home", "about"
+  type    String // section type: navbar, hero, services, process, whyUs, pricing, portfolio, security, results, footer
+  order   Int // render order on the page
+  visible Boolean @default(true)
+  content String // JSON payload with all editable content
+}
+
+// Quote form submissions (mirrors Contact Form 7 / WPForms entries)
+model Lead {
+  id        Int      @id @default(autoincrement())
+  name      String
+  email     String
+  phone     String?
+  interest  String?
+  message   String?
+  createdAt DateTime @default(now())
+}
